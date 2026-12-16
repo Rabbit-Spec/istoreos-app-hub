@@ -25,6 +25,17 @@ select that path and LuCI probes it for readiness. The Open action is
 points and changeguard setup retain their existing owners. A package upgrade
 removes the obsolete KaiPlus port setting and restarts only an active service.
 The optional classic runtime below retains its separate TCP contract.
+APK can retain an old `/etc/init.d/kaiplus` and put the new script in
+`kaiplus.apk-new`. Since 1.0.27-r2 the runtime package also ships its standard
+service script at `/usr/share/kaiplus/kaiplus.init`. The post-install hook checks
+and installs that script before restarting an active service. A differing old
+script is backed up under `/etc/kaiplus/init-backups/`; matching `.apk-new`
+files are removed. Repeated installation does not create duplicate backups.
+The user's `/etc/config/kaiplus` and external data directories are preserved;
+service options belong in UCI rather than edits to the managed init script.
+Run `python3 -m unittest discover -s apps/kaiplus/tests -p test_upgrade.py -v`
+from the repository root to verify retained-init migration, backups, repeat
+installation, failure handling, and active/inactive service behavior.
 The Reasonix source archive's `packaging/openwrt/kaiplus.init` follows the same
 Unix-only profile. Its OpenWrt deployment script uses the current app-hub init,
 manifest and complete LuCI sources, registers both directories, and does not

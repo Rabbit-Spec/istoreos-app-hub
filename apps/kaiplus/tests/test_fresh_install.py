@@ -85,6 +85,7 @@ class FreshInstall(unittest.TestCase):
                 self.assertEqual((dest / "usr/share/kaiplus/kaiplus-web.zip").read_bytes(), b"opaque web ZIP")
                 self.assertFalse((dest / "usr/share/kaiplus/www").exists())
                 installed_init = (dest / "etc/init.d/kaiplus").read_text()
+                self.assertEqual((dest / "usr/share/kaiplus/kaiplus.init").read_text(), installed_init)
                 self.assertIn("--web-zip /usr/share/kaiplus/kaiplus-web.zip", installed_init)
                 self.assertIn('KAIPLUS_BACKUP_DIR="$backup_dir"', installed_init)
                 self.assertNotIn('backup_dir="$(dirname', installed_init)
