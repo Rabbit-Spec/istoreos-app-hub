@@ -54,6 +54,7 @@ local cases = {
  {worker="linkeasefull", proxy=false, listen="0.0.0.0:19290", transport="lan"},
  {worker="stopped", proxy=false, listen="0.0.0.0:19290"},
  {worker="starting", proxy=true, listen="0.0.0.0:19290"},
+ {worker="gateway", proxy=false}, -- old worker omits the actual listener
  {worker="gateway", proxy=false, listen="127.0.0.1:19290"}
 }
 for id, manifest in pairs(manifests) do
@@ -173,6 +174,10 @@ start_service
                     service.parent.mkdir(parents=True)
                     service.write_text('#!/bin/sh\nprintf "%s" "$*" > "$TEST_RESTART_LOG"\nexit "$TEST_RESTART_STATUS"\n')
                     service.chmod(0o755)
+                    if app == "kaiplus":
+                        managed = root / "usr/share/kaiplus/kaiplus.init"
+                        managed.parent.mkdir(parents=True)
+                        managed.write_bytes(service.read_bytes())
                     script = re.sub(r"/(?:usr/share|etc/init\.d)/", lambda match: str(root) + match.group(0), body)
                     stubs = r'''
 uci() { printf '%s\n' "$*" >> "$TEST_UCI_LOG"; }

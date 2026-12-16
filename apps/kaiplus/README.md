@@ -25,6 +25,13 @@ select that path and LuCI probes it for readiness. The Open action is
 points and changeguard setup retain their existing owners. A package upgrade
 removes the obsolete KaiPlus port setting and restarts only an active service.
 The optional classic runtime below retains its separate TCP contract.
+The runtime and LuCI packages require `linkease-app-entry >=3.0.25-r2` (APK;
+`3.0.25-2` on opkg). This worker reports its active listener and migrates the
+old shipped loopback default, allowing the shared resolver to choose the LAN
+Apps port on ordinary uhttpd. An older loopback-only worker cannot provide a
+browser fallback even when KaiPlus itself is ready. The status page keeps its
+Open link visible once KaiPlus is ready and always uses the shared open action;
+it never hardcodes a same-origin path or an application TCP port.
 APK can retain an old `/etc/init.d/kaiplus` and put the new script in
 `kaiplus.apk-new`. Since 1.0.27-r2 the runtime package also ships its standard
 service script at `/usr/share/kaiplus/kaiplus.init`. The post-install hook checks

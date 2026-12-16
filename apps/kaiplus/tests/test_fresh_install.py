@@ -140,6 +140,18 @@ class FreshInstall(unittest.TestCase):
                     f"{dependency} (>={version}-r{release})",
                 )
 
+    def test_runtime_and_luci_require_entry_with_shared_lan_support(self):
+        provider = (HUB / "apps/linkeasefull/linkease-app-entry/Makefile").read_text()
+        version = re.search(r"^PKG_VERSION:=(.+)$", provider, re.MULTILINE).group(1)
+        release = re.search(r"^PKG_RELEASE:=(.+)$", provider, re.MULTILINE).group(1)
+        for consumer in ("kaiplus/Makefile", "luci-app-kaiplus/Makefile"):
+            with self.subTest(consumer=consumer):
+                recipe = (APP / consumer).read_text()
+                self.assertIn(
+                    f"linkease-app-entry (>={version}-$(if $(CONFIG_USE_APK),r){release})",
+                    recipe,
+                )
+
 
 if __name__ == "__main__":
     unittest.main()

@@ -39,6 +39,25 @@ and lost uhttpd's `:10000`. A later implementation always selected
 The correct public contract is `/apps/kai/`. KAI itself redirects that root to
 `/apps/kai/web/`; callers must not encode that implementation detail.
 
+## KaiPlus with an older shared entry
+
+The December 2026 device incident combined a ready KaiPlus Unix socket and
+`luci-lib-linkeaseauth 1.2.1-r5` with `linkease-app-entry 3.0.23-r1`. Ordinary
+uhttpd had no `/apps` proxy support, the entry bound `127.0.0.1:19290`, and its
+state omitted `listen`. The resolver correctly refused to advertise a LAN
+URL. The old worker also redirected unauthenticated requests to a relative
+LuCI path on the entry port, where that path returned 404. Changing the bind
+alone would therefore not complete the login flow.
+
+KaiPlus runtime and LuCI now require entry `>=3.0.25-r2` (APK, `3.0.25-2` on
+opkg). Publish and upgrade that independent shared package alongside KaiPlus;
+a newer Lua resolver alone cannot upgrade an already-installed unversioned
+runtime dependency. Verify the running worker reports its LAN listener, then
+test the unified open action through LuCI and its authentication return flow.
+Keep the Open link visible when KaiPlus is ready. Do not hardcode
+`/apps/kaiplus/` on a device without the proxy or restore the private backend's
+old public TCP port as a workaround.
+
 ## Software-center entry is not the application-open action
 
 KAI establishes two different user intents that future plugins must preserve:

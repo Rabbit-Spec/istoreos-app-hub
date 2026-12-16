@@ -55,7 +55,7 @@ define Package/$(PKG_NAME)
 	URL:=https://github.com/linkease/istore-packages
 	DEPENDS:=@(x86_64||aarch64) +linkease-app-entry +changeguard
 	# Build matrix: OpenWrt 21.02 OPKG uses -N; 25.12 APK uses -rN.
-	EXTRA_DEPENDS:=changeguard (>=0.3.6-$(if $(CONFIG_USE_APK),r)1), luci-lib-linkeaseauth (>=1.2.1-r5)
+	EXTRA_DEPENDS:=changeguard (>=0.3.6-$(if $(CONFIG_USE_APK),r)1), luci-lib-linkeaseauth (>=1.2.1-r5), linkease-app-entry (>=3.0.25-$(if $(CONFIG_USE_APK),r)2)
 endef
 
 define Package/$(PKG_NAME)/description
@@ -109,7 +109,11 @@ if [ -z "$${IPKG_INSTROOT}" ]; then
 	done
 	uci -q commit kaiplus || printf '%s\n' 'kaiplus: unable to save migrated settings.' >&2
 	if pidof kaiplus kaiplus_bin >/dev/null 2>&1; then
-		/etc/init.d/kaiplus restart || printf '%s\n' 'kaiplus: unable to restart service; restart it manually.' >&2
+		/etc/init.d/kaiplus restart || {
+			status=$$?
+			printf '%s\n' 'kaiplus: unable to restart service; restart it manually.' >&2
+			exit "$$status"
+		}
 	fi
 fi
 exit 0

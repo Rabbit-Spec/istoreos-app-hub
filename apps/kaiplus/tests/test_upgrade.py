@@ -94,13 +94,13 @@ class ServiceUpgrade(unittest.TestCase):
             self.assertEqual(init.read_bytes(), old)
 
     def test_live_upgrade_restarts_only_active_service_using_new_script(self):
-        for running in (False, True):
-            with self.subTest(running=running), tempfile.TemporaryDirectory() as directory:
+        for running, restart_status in ((False, 0), (True, 0), (True, 7)):
+            with self.subTest(running=running, restart_status=restart_status), tempfile.TemporaryDirectory() as directory:
                 root = Path(directory)
                 init, managed, _ = self.fixture(root)
-                managed.write_text('#!/bin/sh\nprintf "new-service %s\\n" "$*" >> "$TEST_EVENTS"\n')
+                managed.write_text('#!/bin/sh\nprintf "new-service %s\\n" "$*" >> "$TEST_EVENTS"\n' + f'exit {restart_status}\n')
                 result = self.run_postinst(root, online=True, running=running)
-                self.assertEqual(result.returncode, 0, result.stderr)
+                self.assertEqual(result.returncode, restart_status if running else 0, result.stderr)
                 self.assertEqual(init.read_bytes(), managed.read_bytes())
                 events = (root / "events").read_text()
                 self.assertEqual("new-service restart\n" in events, running)
