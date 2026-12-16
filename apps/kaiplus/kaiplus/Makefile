@@ -55,7 +55,7 @@ define Package/$(PKG_NAME)
 	URL:=https://github.com/linkease/istore-packages
 	DEPENDS:=@(x86_64||aarch64) +linkease-app-entry +changeguard
 	# Build matrix: OpenWrt 21.02 OPKG uses -N; 25.12 APK uses -rN.
-	EXTRA_DEPENDS:=changeguard (>=0.3.6-$(if $(CONFIG_USE_APK),r)1), luci-lib-linkeaseauth (>=1.2.1-r5), linkease-app-entry (>=3.0.25-$(if $(CONFIG_USE_APK),r)2)
+	EXTRA_DEPENDS:=changeguard (>=0.3.6-$(if $(CONFIG_USE_APK),r)1), luci-lib-linkeaseauth (>=1.2.1-r6), linkease-app-entry (>=3.0.25-$(if $(CONFIG_USE_APK),r)2)
 endef
 
 define Package/$(PKG_NAME)/description

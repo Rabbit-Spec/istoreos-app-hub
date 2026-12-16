@@ -209,8 +209,9 @@ pidof() { [ "$TEST_RUNNING" = 1 ]; }
                 if app != "dockermanager":
                     runtime = (HUB / f"apps/{app}/{app}/Makefile").read_text()
                     luci_recipe = (HUB / f"apps/{app}/luci-app-{app}/Makefile").read_text()
-                    self.assertIn("luci-lib-linkeaseauth (>=1.2.1-r5)", runtime)
-                    self.assertIn("luci-lib-linkeaseauth (>=1.2.1-r5)", luci_recipe)
+                    minimum = "1.2.1-r6" if app == "kaiplus" else "1.2.1-r5"
+                    self.assertIn(f"luci-lib-linkeaseauth (>={minimum})", runtime)
+                    self.assertIn(f"luci-lib-linkeaseauth (>={minimum})", luci_recipe)
 
 
 if __name__ == "__main__":

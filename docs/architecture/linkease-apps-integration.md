@@ -320,6 +320,24 @@ login navigation, but that does not make the application listener HTTPS.
 Remote tunnels must explicitly expose the shared entry; a LuCI-only tunnel
 cannot reach an unpublished LAN port.
 
+For an outer reverse proxy that already routes `/apps/` to the shared entry
+and other requests to LuCI, an administrator can set
+`linkease_app_entry.main.proxy_origin` to its public origin (for example
+`https://router_name.example.com`). The resolver uses the same-origin Apps
+path only for that exact authority; other hosts retain normal LAN resolution.
+The auth bridge uses the configured scheme when stock uhttpd omits forwarded
+protocol headers from CGI. Underscores in deployed device domain names are
+accepted. This setting declares an existing proxy; it does not install a
+proxy, expose a port, or reconfigure a remote tunnel.
+
+The December 2026 DDNSTO device repair used a private Nginx compatibility
+listener on `127.0.0.1:19291`, forwarding `/apps/` to `127.0.0.1:19290` and the
+remaining paths to LuCI on port 80. The existing DDNSTO domain's backend was
+changed to that listener. Its configuration preserves Host, cookies, streamed
+responses and WebSocket upgrades. That listener was manually deployed for the
+device and is not installed by the shared Lua package. Publishing the Lua
+changes alone does not provision this compatibility listener on other devices.
+
 `open` and `status` are read-only. A GET never changes UCI, enables a port,
 starts an application, or switches a worker. Browser launch passes through the
 existing Auth Bridge. API requests without an application session receive 401,
