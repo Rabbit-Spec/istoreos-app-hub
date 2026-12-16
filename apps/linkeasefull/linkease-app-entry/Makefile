@@ -9,7 +9,7 @@ include $(TOPDIR)/rules.mk
 PKG_NAME:=linkease-app-entry
 # This lightweight runtime is released independently from the full desktop.
 PKG_VERSION:=3.0.25
-PKG_RELEASE:=1
+PKG_RELEASE:=2
 
 ARCH_HEXCODE:=
 ifeq ($(ARCH),x86_64)
@@ -55,6 +55,7 @@ define Package/$(PKG_NAME)/postinst
 #!/bin/sh
 if [ -z "$${IPKG_INSTROOT}" ]; then
 	[ -f /etc/uci-defaults/linkease-app-entry ] && /etc/uci-defaults/linkease-app-entry && rm -f /etc/uci-defaults/linkease-app-entry
+	/etc/init.d/linkease-app-entry restart >/dev/null 2>&1 || true
 fi
 exit 0
 endef
