@@ -30,8 +30,8 @@ class LinkEaseAppEntryContractTest(unittest.TestCase):
         self.assertNotIn("define Package/linkease-app-entry", full_makefile)
         self.assertNotIn("linkease-app-entryd", full_makefile)
         self.assertNotIn("linkease-app-gateway", full_makefile)
-        self.assertIn("PKG_VERSION:=3.0.25", makefile)
-        self.assertIn("PKG_RELEASE:=2", makefile)
+        self.assertIn("PKG_VERSION:=3.0.26", makefile)
+        self.assertIn("PKG_RELEASE:=1", makefile)
         self.assertIn(
             "PKG_SOURCE:=linkease-app-entry-runtime-$(PKG_VERSION)-linux-$(LINKEASE_RUNTIME_ARCH).tar.gz",
             makefile,
@@ -41,11 +41,11 @@ class LinkEaseAppEntryContractTest(unittest.TestCase):
             makefile,
         )
         self.assertIn(
-            "6f7b433d0443f0a9618fbfb48a3526665019ecde6c5922edf262643022400d02",
+            "9854a1e95260213629e570ec6d707aa4ad44e09fb1325835613d3d1d849c9317",
             makefile,
         )
         self.assertIn(
-            "bcf9aacd4bd54d89cc9f277283bd3000469f7a13f306139c5a18761e05a16775",
+            "4927f12a32167dd82c30710a85bf26794cfefd52b562193c0e7eca9ffc78100d",
             makefile,
         )
         self.assertNotIn(
