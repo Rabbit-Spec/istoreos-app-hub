@@ -4,6 +4,7 @@ set -euo pipefail
 source_dir="${TARGET_TMP:-}"
 source_dir_set=0
 repo_root="${ISTORE_REPO:-}"
+linkease_bins_contract="${LINKEASE_BINS_CONTRACT:-}"
 urls_env=""
 download_env="${OPENWRT_ARTIFACT_ENV:-}"
 run_id="${OPENWRT_ACTIONS_RUN_ID:-}"
@@ -36,6 +37,8 @@ Options:
   --urls-env FILE    Env file to source. Defaults to SOURCE_DIR/urls.env.
   --download-env FILE  Environment file to source before downloads.
   --repo-root DIR    Repository root to receive bin/packages and bin/apks.
+  --linkease-bins-contract FILE  Whitelist from linkease-bins-git; defaults to
+                     the sibling of the istore-repo checkout.
   --run-id ID        Override OPENWRT_ACTIONS_RUN_ID.
   --branch NAME      Override branch name. Defaults to zip-RUN_ID.
   --skip-download    Use existing arm64.zip and/or x64.zip.
@@ -76,6 +79,11 @@ while [ "$#" -gt 0 ]; do
         --repo-root)
             [ "$#" -ge 2 ] || die "missing value for --repo-root"
             repo_root="$2"
+            shift 2
+            ;;
+        --linkease-bins-contract)
+            [ "$#" -ge 2 ] || die "missing value for --linkease-bins-contract"
+            linkease_bins_contract="$2"
             shift 2
             ;;
         --run-id)
@@ -131,6 +139,7 @@ require_cmd unzip
 require_cmd rsync
 require_cmd mktemp
 require_cmd git
+require_cmd python3
 
 [ -n "${repo_root}" ] || repo_root="$(git rev-parse --show-toplevel)"
 [ -n "${source_dir}" ] || die "TARGET_TMP or --source-dir is required"
@@ -139,6 +148,8 @@ require_cmd git
 
 source_dir="$(cd "${source_dir}" && pwd)"
 repo_root="$(cd "${repo_root}" && pwd)"
+[ -n "${linkease_bins_contract}" ] || \
+    linkease_bins_contract="$(dirname "${repo_root}")/linkease-bins-git/contract.json"
 
 if [ -n "${download_env}" ]; then
     [ -f "${download_env}" ] || die "download environment not found: ${download_env}"
@@ -234,6 +245,74 @@ if check_completed_import; then
     exit 0
 fi
 
+[ -r "${linkease_bins_contract}" ] || die "LinkEase whitelist not readable: ${linkease_bins_contract}"
+contract_names="$(python3 - "${linkease_bins_contract}" <<'PY'
+import json
+import re
+import sys
+
+with open(sys.argv[1], encoding="utf-8") as source:
+    contract = json.load(source)
+if contract.get("schema_version") != 1 or not isinstance(contract.get("apps"), dict):
+    raise ValueError("invalid LinkEase contract schema")
+names = set()
+for routes in contract["apps"].values():
+    if not isinstance(routes, dict):
+        raise ValueError("invalid LinkEase contract routes")
+    for route in ("arch", "noarch"):
+        packages = routes.get(route)
+        if not isinstance(packages, list):
+            raise ValueError("invalid LinkEase contract package list")
+        for name in packages:
+            if not isinstance(name, str) or not re.fullmatch(r"[A-Za-z0-9][A-Za-z0-9+_.-]*", name):
+                raise ValueError("invalid LinkEase package name")
+            if name in names:
+                raise ValueError("duplicate LinkEase package name: " + name)
+            names.add(name)
+if not names:
+    raise ValueError("empty LinkEase package whitelist")
+print("\n".join(sorted(names)))
+PY
+)" || die "failed to load LinkEase whitelist: ${linkease_bins_contract}"
+mapfile -t direct_package_names <<< "${contract_names}"
+echo "exclude ${#direct_package_names[@]} direct-feed package names from ${linkease_bins_contract}"
+
+direct_package_name() {
+    local basename="$1"
+    local kind="$2"
+    local name
+
+    for name in "${direct_package_names[@]}"; do
+        if { [ "${kind}" = ipk ] && \
+             { [[ "${basename}" == "${name}"_[0-9]*_*.ipk ]] ||
+               [[ "${basename}" == "${name}"_git-[0-9]*_*.ipk ]] ||
+               [[ "${basename}" == "${name}"_v[0-9]*_*.ipk ]]; }; } || \
+           { [ "${kind}" = apk ] && \
+             { [[ "${basename}" == "${name}"-[0-9]*.apk ]] ||
+               [[ "${basename}" == "${name}"-git-[0-9]*.apk ]] ||
+               [[ "${basename}" == "${name}"-v[0-9]*.apk ]]; }; }; then
+            printf '%s\n' "${name}"
+            return 0
+        fi
+    done
+    return 1
+}
+
+ambiguous_direct_package_name() {
+    local basename="$1"
+    local kind="$2"
+    local name
+
+    for name in "${direct_package_names[@]}"; do
+        if { [ "${kind}" = ipk ] && [[ "${basename}" == "${name}"_*_*.ipk ]]; } || \
+           { [ "${kind}" = apk ] && [[ "${basename}" == "${name}"-*.apk ]]; }; then
+            printf '%s\n' "${name}"
+            return 0
+        fi
+    done
+    return 1
+}
+
 arm_zip="${source_dir}/arm64.zip"
 x64_zip="${source_dir}/x64.zip"
 
@@ -302,7 +381,8 @@ sync_dir() {
     local src="$1"
     local dest="$2"
     local label="$3"
-    local -a rsync_args=(-a --ignore-existing --itemize-changes)
+    local -a rsync_args=(-a --ignore-existing --itemize-changes
+        --include='*/' --include='*.ipk' --include='*.apk' --exclude='*')
 
     if [ "${dry_run}" -eq 1 ]; then
         rsync_args+=(--dry-run)
@@ -502,12 +582,6 @@ finish_branch() {
     fi
 }
 
-if [ "${dry_run}" -eq 0 ]; then
-    prepare_branch
-else
-    echo "dry-run: skip git branch creation for ${branch_name}"
-fi
-
 arm_dir="${tmpdir}/arm64"
 x64_dir="${tmpdir}/x64"
 
@@ -520,6 +594,38 @@ if [ "${have_x64}" -eq 1 ]; then
     extract_archive "${x64_zip}" "${x64_dir}"
 else
     echo "skip x64: archive not available"
+fi
+
+eligible_packages=0
+for archive_dir in "${arm_dir}" "${x64_dir}"; do
+    for kind in ipk apk; do
+        for layout in apps nas nas_luci; do
+            package_dir="${archive_dir}/${kind}/${layout}"
+            [ -d "${package_dir}" ] || continue
+            while IFS= read -r -d '' file; do
+                [ ! -L "${file}" ] || die "package symlink is not allowed: ${file#"${tmpdir}/"}"
+                if package_name="$(direct_package_name "$(basename "${file}")" "${kind}")"; then
+                    echo "skip direct-feed package: ${file#"${tmpdir}/"} (${package_name})"
+                    rm -f -- "${file}"
+                elif package_name="$(ambiguous_direct_package_name "$(basename "${file}")" "${kind}")"; then
+                    die "ambiguous version for direct-feed package ${package_name}: ${file#"${tmpdir}/"}"
+                else
+                    eligible_packages=$((eligible_packages + 1))
+                fi
+            done < <(find "${package_dir}" \( -type f -o -type l \) -name "*.${kind}" -print0)
+        done
+    done
+done
+
+if [ "${eligible_packages}" -eq 0 ]; then
+    echo "no packages eligible for istore-repo; skip branch ${branch_name}"
+    exit 0
+fi
+
+if [ "${dry_run}" -eq 0 ]; then
+    prepare_branch
+else
+    echo "dry-run: skip git branch creation for ${branch_name}"
 fi
 
 all_luci_dir="${tmpdir}/all_nas_luci"

@@ -17,6 +17,8 @@ Environment:
   TARGET_SSH_PORT         Optional SSH port
   TARGET_TMP              Remote temp directory
   ISTORE_REPO             Remote istore-repo checkout
+  LINKEASE_BINS_CONTRACT  Remote linkease-bins-git/contract.json; defaults to
+                          the sibling of ISTORE_REPO
 
 Options:
   --repo OWNER/REPO       Defaults to linkease/openwrt-app-actions
@@ -58,6 +60,7 @@ target_ssh="${TARGET_SSH:-}"
 target_ssh_port="${TARGET_SSH_PORT:-}"
 target_tmp="${TARGET_TMP:-}"
 istore_repo="${ISTORE_REPO:-}"
+linkease_bins_contract="${LINKEASE_BINS_CONTRACT:-}"
 dry_run=0
 remote_dry_run=0
 no_push=0
@@ -110,6 +113,9 @@ esac
 [[ -n "$target_ssh" ]] || die "TARGET_SSH is required"
 [[ -n "$target_tmp" ]] || die "TARGET_TMP is required"
 [[ -n "$istore_repo" ]] || die "ISTORE_REPO is required"
+if [[ -z "$linkease_bins_contract" ]]; then
+  linkease_bins_contract="$(dirname -- "${istore_repo%/}")/linkease-bins-git/contract.json"
+fi
 if [[ -n "$target_ssh_port" ]]; then
   [[ "$target_ssh_port" =~ ^[0-9]+$ ]] || die "TARGET_SSH_PORT must be numeric: $target_ssh_port"
   ((target_ssh_port >= 1 && target_ssh_port <= 65535)) || die "TARGET_SSH_PORT is out of range: $target_ssh_port"
@@ -140,6 +146,7 @@ if [[ "$dry_run" == "1" ]]; then
   printf 'would upload %s to %s:%s\n' "$download_env" "$target_ssh" "$remote_download_env"
   [[ -z "$target_ssh_port" ]] || printf 'would use SSH port %s\n' "$target_ssh_port"
   printf 'would execute remote import for branch zip-%s\n' "$run_id"
+  printf 'would exclude direct-feed packages listed in %s\n' "$linkease_bins_contract"
   exit 0
 fi
 
@@ -155,6 +162,7 @@ remote_args=(
   "--urls-env" "$remote_urls"
   "--download-env" "$remote_download_env"
   "--repo-root" "$istore_repo"
+  "--linkease-bins-contract" "$linkease_bins_contract"
   "--run-id" "$run_id"
 )
 
