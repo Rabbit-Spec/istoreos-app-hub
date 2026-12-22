@@ -7,14 +7,14 @@
 include $(TOPDIR)/rules.mk
 
 PKG_NAME:=quarkopen
-PKG_VERSION:=1.4.5
+PKG_VERSION:=1.4.6
 PKG_RELEASE:=1
 PKG_LICENSE:=MIT
 PKG_MAINTAINER:=LyricsGod
 
 PKG_SOURCE_PROTO:=git
 PKG_SOURCE_URL:=https://github.com/LyricsGod/luci-app-quarkopen.git
-PKG_SOURCE_VERSION:=8bacfeade5216c04d1f22d5fa9e5337c73400f3c
+PKG_SOURCE_VERSION:=33a63145832d0ff3ce182cca03e289dfaa76e1a9
 
 PKG_BUILD_DIR:=$(BUILD_DIR)/$(PKG_NAME)-$(PKG_VERSION)
 
@@ -74,7 +74,7 @@ define Build/Configure
 endef
 
 define Build/Compile
-	$(MAKE) -C $(PKG_BUILD_DIR) \
+	$(MAKE) -C $(PKG_BUILD_DIR)/quarkopen/src \
 		CC="$(TARGET_CC)" \
 		AR="$(TARGET_AR)" \
 		STRIP="$(TARGET_STRIP)" \
@@ -85,7 +85,7 @@ endef
 
 define Package/quarkopen/install
 	$(INSTALL_DIR) $(1)/usr/bin
-	$(INSTALL_BIN) $(PKG_BUILD_DIR)/quarkopen $(1)/usr/bin/quarkopen
+	$(INSTALL_BIN) $(PKG_BUILD_DIR)/quarkopen/src/quarkopen $(1)/usr/bin/quarkopen
 	$(INSTALL_DIR) $(1)/etc/init.d
 	$(INSTALL_BIN) ./files/quarkopen.init $(1)/etc/init.d/quarkopen
 	$(INSTALL_DIR) $(1)/etc/config
