@@ -1,0 +1,204 @@
+{
+  "work_removed": true,
+  "lock_removed": true,
+  "id": "task-1797902818-aaf04d98f2eebea93784f682",
+  "samples": [
+    {
+      "received_bytes": 1310648,
+      "filename": "go1.26.10.linux-amd64.tar.gz",
+      "total_bytes": 66936659,
+      "stage": "download",
+      "source": "origin"
+    },
+    {
+      "received_bytes": 4472647,
+      "filename": "go1.26.10.linux-amd64.tar.gz",
+      "total_bytes": 66936659,
+      "stage": "download",
+      "source": "origin"
+    },
+    {
+      "received_bytes": 8917090,
+      "filename": "go1.26.10.linux-amd64.tar.gz",
+      "average_bytes_per_second": 8917090,
+      "total_bytes": 66936659,
+      "stage": "download",
+      "source": "origin"
+    },
+    {
+      "received_bytes": 10210715,
+      "filename": "go1.26.10.linux-amd64.tar.gz",
+      "average_bytes_per_second": 5105357.5,
+      "total_bytes": 66936659,
+      "stage": "download",
+      "source": "origin"
+    },
+    {
+      "received_bytes": 13375635,
+      "filename": "go1.26.10.linux-amd64.tar.gz",
+      "average_bytes_per_second": 4458545,
+      "total_bytes": 66936659,
+      "stage": "download",
+      "source": "origin"
+    },
+    {
+      "received_bytes": 17834180,
+      "filename": "go1.26.10.linux-amd64.tar.gz",
+      "average_bytes_per_second": 4458545,
+      "total_bytes": 66936659,
+      "stage": "download",
+      "source": "origin"
+    },
+    {
+      "received_bytes": 22292725,
+      "filename": "go1.26.10.linux-amd64.tar.gz",
+      "average_bytes_per_second": 4458545,
+      "total_bytes": 66936659,
+      "stage": "download",
+      "source": "origin"
+    },
+    {
+      "received_bytes": 25575007,
+      "filename": "go1.26.10.linux-amd64.tar.gz",
+      "average_bytes_per_second": 4262501.166666667,
+      "total_bytes": 66936659,
+      "stage": "download",
+      "source": "origin"
+    },
+    {
+      "received_bytes": 26751270,
+      "filename": "go1.26.10.linux-amd64.tar.gz",
+      "average_bytes_per_second": 4458545,
+      "total_bytes": 66936659,
+      "stage": "download",
+      "source": "origin"
+    },
+    {
+      "received_bytes": 31209815,
+      "filename": "go1.26.10.linux-amd64.tar.gz",
+      "average_bytes_per_second": 4458545,
+      "total_bytes": 66936659,
+      "stage": "download",
+      "source": "origin"
+    },
+    {
+      "received_bytes": 31993391,
+      "filename": "go1.26.10.linux-amd64.tar.gz",
+      "average_bytes_per_second": 3999173.875,
+      "total_bytes": 66936659,
+      "stage": "download",
+      "source": "origin"
+    },
+    {
+      "received_bytes": 35667687,
+      "filename": "go1.26.10.linux-amd64.tar.gz",
+      "average_bytes_per_second": 4458460.875,
+      "total_bytes": 66936659,
+      "stage": "download",
+      "source": "origin"
+    },
+    {
+      "received_bytes": 39697073,
+      "filename": "go1.26.10.linux-amd64.tar.gz",
+      "average_bytes_per_second": 4410785.888888889,
+      "total_bytes": 66936659,
+      "stage": "download",
+      "source": "origin"
+    },
+    {
+      "received_bytes": 40126905,
+      "filename": "go1.26.10.linux-amd64.tar.gz",
+      "average_bytes_per_second": 4458545,
+      "total_bytes": 66936659,
+      "stage": "download",
+      "source": "origin"
+    },
+    {
+      "received_bytes": 44585450,
+      "filename": "go1.26.10.linux-amd64.tar.gz",
+      "average_bytes_per_second": 4458545,
+      "total_bytes": 66936659,
+      "stage": "download",
+      "source": "origin"
+    },
+    {
+      "received_bytes": 47921867,
+      "filename": "go1.26.10.linux-amd64.tar.gz",
+      "average_bytes_per_second": 4356533.363636363,
+      "total_bytes": 66936659,
+      "stage": "download",
+      "source": "origin"
+    },
+    {
+      "received_bytes": 49043995,
+      "filename": "go1.26.10.linux-amd64.tar.gz",
+      "average_bytes_per_second": 4458545,
+      "total_bytes": 66936659,
+      "stage": "download",
+      "source": "origin"
+    },
+    {
+      "received_bytes": 53502540,
+      "filename": "go1.26.10.linux-amd64.tar.gz",
+      "average_bytes_per_second": 4458545,
+      "total_bytes": 66936659,
+      "stage": "download",
+      "source": "origin"
+    },
+    {
+      "received_bytes": 54391895,
+      "filename": "go1.26.10.linux-amd64.tar.gz",
+      "average_bytes_per_second": 4183991.923076923,
+      "total_bytes": 66936659,
+      "stage": "download",
+      "source": "origin"
+    },
+    {
+      "received_bytes": 57961085,
+      "filename": "go1.26.10.linux-amd64.tar.gz",
+      "average_bytes_per_second": 4458545,
+      "total_bytes": 66936659,
+      "stage": "download",
+      "source": "origin"
+    },
+    {
+      "received_bytes": 62419630,
+      "filename": "go1.26.10.linux-amd64.tar.gz",
+      "average_bytes_per_second": 4458545,
+      "total_bytes": 66936659,
+      "stage": "download",
+      "source": "origin"
+    },
+    {
+      "received_bytes": 66877966,
+      "filename": "go1.26.10.linux-amd64.tar.gz",
+      "average_bytes_per_second": 4458531.066666666,
+      "total_bytes": 66936659,
+      "stage": "download",
+      "source": "origin"
+    },
+    {
+      "received_bytes": 66936659,
+      "filename": "go1.26.10.linux-amd64.tar.gz",
+      "average_bytes_per_second": 4183541.1875,
+      "total_bytes": 66936659,
+      "stage": "download",
+      "source": "origin"
+    },
+    {
+      "received_bytes": 66936659,
+      "filename": "go1.26.10.linux-amd64.tar.gz",
+      "total_bytes": 66936659,
+      "stage": "verify",
+      "source": "origin"
+    }
+  ],
+  "result": {
+    "downloaded": true,
+    "sha256": "ccfe7ae822d2c2f41f4fe7c956199967a4dac22d0ee0d2b2bfdb440aab3b20c5",
+    "bytes": 66936659
+  },
+  "status": "success",
+  "passed": true,
+  "scope": "Real origin HTTPS download with test-process-only curl 4M rate limit; production URL/hash/command lifecycle unchanged"
+}

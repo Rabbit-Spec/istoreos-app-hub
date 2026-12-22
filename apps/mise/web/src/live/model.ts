@@ -1,11 +1,12 @@
+import type {DownloadProgress,StorageDetail} from './feedback'
 import type {CatalogEntry,LibraryReceipt,RuntimeReceipt,RuntimeTool,RuntimeAbi} from '../domain/protocol'
 export type Language=RuntimeTool
 export type Libc=RuntimeAbi
 export type Runtime={id:string;entryId:string;language:Language;version:string;libc:Libc;arch:'x86_64'|'aarch64';npm:string;library?:string;size:number|null;verified:boolean;default:boolean;probes:Record<string,string>;installed:number;pythonTools?:{pipVersion:string|null;venv:string;source:'probe'}}
-export type Task={id:string;title:string;status:'running'|'success'|'failed'|'canceled'|'interrupted';phase:number;failedPhase?:number;phases:string[];started:number;logs:string[];result:string;library?:string;runtime?:Runtime}
+export type Task={downloadProgress?:DownloadProgress;id:string;title:string;status:'running'|'success'|'failed'|'canceled'|'interrupted';phase:number;failedPhase?:number;phases:string[];started:number;logs:string[];result:string;library?:string;runtime?:Runtime}
 export type Plan={id:string;instance:string;summary:string[]}
-export type State={stamp:number;revision:number;arch:'x86_64'|'aarch64';path:string;managedHome?:string;storagePaths:string[];storageDefault:string;storageLocked:boolean;online:boolean;storageError?:string;acceleration:boolean;gateway:boolean;free:number|null;cache:number|null;catalog:CatalogEntry[];runtimes:Runtime[];libraries:Array<LibraryReceipt&{references:number}>;defaults:Partial<Record<Language,string>>;defaultLabels:Partial<Record<Language,string>>;defaultsKnown:Partial<Record<Language,boolean>>;capabilities:Partial<Record<Language,{enabled:boolean;reason?:string}>>;defaultLibrary:string;tasks:Task[];warnings:string[]}
-export type RawTask={id:string;status:Task['status'];phase:string;started:number;logs:string[];error?:{message:string};result?:RuntimeReceipt|string;plan?:{entry?:string;instance?:string;source:string;kind?:string;library?:string};cleaned?:boolean}
+export type State={stamp:number;revision:number;arch:'x86_64'|'aarch64';path:string;managedHome?:string;storagePaths:string[];storageDetails?:Record<string,StorageDetail>;storageDefault:string;storageLocked:boolean;online:boolean;storageError?:string;acceleration:boolean;gateway:boolean;free:number|null;cache:number|null;catalog:CatalogEntry[];runtimes:Runtime[];libraries:Array<LibraryReceipt&{references:number}>;defaults:Partial<Record<Language,string>>;defaultLabels:Partial<Record<Language,string>>;defaultsKnown:Partial<Record<Language,boolean>>;capabilities:Partial<Record<Language,{enabled:boolean;reason?:string}>>;defaultLibrary:string;tasks:Task[];warnings:string[]}
+export type RawTask={download_progress?:unknown;id:string;status:Task['status'];phase:string;started:number;logs:string[];error?:{message:string};result?:RuntimeReceipt|string;plan?:{entry?:string;instance?:string;source:string;kind?:string;library?:string};cleaned?:boolean}
 export function isDefault(s:State,id:string){return s.runtimes.find(r=>r.id===id)?.default===true}
 export function quote(value:string){return "'"+value.replaceAll("'","'\\''")+"'"}
 export function usageCommands(store:string,r:Runtime){

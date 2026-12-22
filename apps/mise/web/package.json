@@ -9,7 +9,7 @@
   "scripts": {
     "typecheck": "vue-tsc --noEmit",
     "build": "vite build",
-    "test": "node --test tests/model.test.ts tests/wrap.test.ts tests/python-venv.test.ts",
+    "test": "node --experimental-transform-types --test tests/model.test.ts tests/wrap.test.ts tests/python-venv.test.ts tests/feedback.test.ts",
     "build:live": "vite build --config vite.live.config.ts"
   },
   "dependencies": {

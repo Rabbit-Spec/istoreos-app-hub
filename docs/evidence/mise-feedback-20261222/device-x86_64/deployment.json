@@ -1,0 +1,145 @@
+{
+  "schema_version": 1,
+  "host": "192.168.30.7",
+  "arch": "x86_64",
+  "stage": "/mnt/data_md1p1/Configs/mise-feedback-20261222-012314",
+  "files": [
+    {
+      "key": "0000",
+      "target": "/usr/share/mise-runtime/lib/artifacts.lua",
+      "source": "apps/mise/mise-runtime/files/lib/artifacts.lua",
+      "mode": 420,
+      "config": false,
+      "sha256": "91d4dd49927e7867a05933dfad2e6ba99a8030eddeb07290e9b3a63d644c14ff"
+    },
+    {
+      "key": "0001",
+      "target": "/usr/share/mise-runtime/lib/status.lua",
+      "source": "apps/mise/mise-runtime/files/lib/status.lua",
+      "mode": 420,
+      "config": false,
+      "sha256": "32edd6cdf24eb34a37502b15c098ef6e240849728715d49ce7a0a9e0aa148961"
+    },
+    {
+      "key": "0002",
+      "target": "/usr/share/mise-runtime/lib/storage-paths.lua",
+      "source": "apps/mise/mise-runtime/files/lib/storage-paths.lua",
+      "mode": 420,
+      "config": false,
+      "sha256": "115abd5f5848d3d1e3fa4b7d0caa1e42e40bcf893ae1e9b5697c70e560eff003"
+    },
+    {
+      "key": "0003",
+      "target": "/usr/share/mise-runtime/lib/download-progress.lua",
+      "source": "apps/mise/mise-runtime/files/lib/download-progress.lua",
+      "mode": 420,
+      "config": false,
+      "sha256": "65a6e139bd6e185308eb8d3fb98d01dd32164a309db59ab7018d01f38f7afa54"
+    },
+    {
+      "key": "0004",
+      "target": "/www/luci-static/resources/mise/app.js",
+      "source": "apps/mise/luci-app-mise/htdocs/luci-static/resources/mise/app.js",
+      "mode": 420,
+      "config": false,
+      "sha256": "b31e4f20241dc6c204f25933e43e5a9e164c39944dc848da05eb5b130bc30ceb"
+    },
+    {
+      "key": "0005",
+      "target": "/www/luci-static/resources/mise/style.css",
+      "source": "apps/mise/luci-app-mise/htdocs/luci-static/resources/mise/style.css",
+      "mode": 420,
+      "config": false,
+      "sha256": "8213620ce2e65db163e57b4523bf55158292d745642c7f8e85801e4e60994558"
+    }
+  ],
+  "completed": true,
+  "result": {
+    "files": [
+      {
+        "before": {
+          "uid": 0,
+          "mode": 644,
+          "sha256": "436424bef53ea9ab52b4463b94639cc96af55b564f8161ba62e4a0701673f61c",
+          "gid": 0
+        },
+        "config": false,
+        "key": "0000",
+        "target": "/usr/share/mise-runtime/lib/artifacts.lua",
+        "mode": 420,
+        "sha256": "91d4dd49927e7867a05933dfad2e6ba99a8030eddeb07290e9b3a63d644c14ff",
+        "action": "update"
+      },
+      {
+        "before": {
+          "uid": 0,
+          "mode": 644,
+          "sha256": "ec83055534a667aeda6dcbb580cee0f0130007fd01ef75c319449fe33db55146",
+          "gid": 0
+        },
+        "config": false,
+        "key": "0001",
+        "target": "/usr/share/mise-runtime/lib/status.lua",
+        "mode": 420,
+        "sha256": "32edd6cdf24eb34a37502b15c098ef6e240849728715d49ce7a0a9e0aa148961",
+        "action": "update"
+      },
+      {
+        "before": {
+          "uid": 0,
+          "mode": 644,
+          "sha256": "4929fc14b84070ab00eef8b6438242dd09da6083148ae503fe7f36e5835d7ce1",
+          "gid": 0
+        },
+        "config": false,
+        "key": "0002",
+        "target": "/usr/share/mise-runtime/lib/storage-paths.lua",
+        "mode": 420,
+        "sha256": "115abd5f5848d3d1e3fa4b7d0caa1e42e40bcf893ae1e9b5697c70e560eff003",
+        "action": "update"
+      },
+      {
+        "config": false,
+        "key": "0003",
+        "target": "/usr/share/mise-runtime/lib/download-progress.lua",
+        "mode": 420,
+        "sha256": "65a6e139bd6e185308eb8d3fb98d01dd32164a309db59ab7018d01f38f7afa54",
+        "action": "update"
+      },
+      {
+        "before": {
+          "uid": 0,
+          "mode": 644,
+          "sha256": "7a9c87b3e59c6760a11976366e1571d6680e72edc6a5da2aad44b95de3673e10",
+          "gid": 0
+        },
+        "config": false,
+        "key": "0004",
+        "target": "/www/luci-static/resources/mise/app.js",
+        "mode": 420,
+        "sha256": "b31e4f20241dc6c204f25933e43e5a9e164c39944dc848da05eb5b130bc30ceb",
+        "action": "update"
+      },
+      {
+        "before": {
+          "uid": 0,
+          "mode": 644,
+          "sha256": "d88aa9fd9426e6e1e48fae1570fb613d019764fc0d4dd5459dd1635202988fcd",
+          "gid": 0
+        },
+        "config": false,
+        "key": "0005",
+        "target": "/www/luci-static/resources/mise/style.css",
+        "mode": 420,
+        "sha256": "8213620ce2e65db163e57b4523bf55158292d745642c7f8e85801e4e60994558",
+        "action": "update"
+      }
+    ],
+    "boot_id": "075aca12-a4cd-4fcc-a209-2b5ebcb56938",
+    "schema_version": 1,
+    "applied": true
+  },
+  "rollback": "lua /mnt/data_md1p1/Configs/mise-feedback-20261222-012314/apply.lua restore /mnt/data_md1p1/Configs/mise-feedback-20261222-012314",
+  "test_root": "/mnt/data_md1p1/Configs/Runtime-feedback-20261222-012314",
+  "scope": "six changed mise files only; no package DB update"
+}

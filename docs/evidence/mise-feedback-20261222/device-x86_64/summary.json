@@ -1,0 +1,42 @@
+{
+  "passed": true,
+  "host": "192.168.30.7",
+  "arch": "x86_64",
+  "firmware": "iStoreOS 24.10.8",
+  "production_code_changes_required": false,
+  "deployment": "six changed files, backed up before replacement, package database untouched",
+  "real_downloads": {
+    "origin": {
+      "sha256_verified": true,
+      "bytes": 66936659
+    },
+    "ks_cli": {
+      "sha256_verified": true,
+      "bytes": 70680823
+    },
+    "paced_origin_speed_samples": 21
+  },
+  "real_browser_checks": 5,
+  "full_runtime_install": "Go 1.27.4, native probes passed, fixed wrap executed go version successfully",
+  "cleanup": {
+    "runtimes_remaining": 0,
+    "work_directories_remaining": 0,
+    "cache_files_remaining": 0,
+    "configuration_unchanged": true,
+    "config_sha256": "c62bc370d37f86ee3040c0ed90ed737926cb58572c999119a6402e230a6389cf",
+    "routing_restored": true,
+    "passed": true,
+    "lock_removed": true,
+    "fault_backup_absent": true
+  },
+  "ephemeral_sessions_destroyed": true,
+  "code_left_deployed": true,
+  "rollback": "lua /mnt/data_md1p1/Configs/mise-feedback-20261222-012314/apply.lua restore /mnt/data_md1p1/Configs/mise-feedback-20261222-012314",
+  "test_repository": "/mnt/data_md1p1/Configs/Runtime-feedback-20261222-012314",
+  "backup_directory": "/mnt/data_md1p1/Configs/mise-feedback-20261222-012314",
+  "limitations": [
+    "Only the explicitly authorized x86_64 host was tested; no aarch64 deployment",
+    "Source-file deployment does not validate IPK/APK package dependencies, ownership or upgrade hooks",
+    "Physical disk unplug was not performed; local failure-handling coverage remains separate"
+  ]
+}

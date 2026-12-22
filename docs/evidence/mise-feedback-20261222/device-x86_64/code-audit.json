@@ -1,0 +1,33 @@
+{
+  "boot_id": "075aca12-a4cd-4fcc-a209-2b5ebcb56938",
+  "configs_preserved": 0,
+  "arch": "x86_64",
+  "files": [
+    {
+      "target": "/usr/share/mise-runtime/lib/artifacts.lua",
+      "passed": true
+    },
+    {
+      "target": "/usr/share/mise-runtime/lib/status.lua",
+      "passed": true
+    },
+    {
+      "target": "/usr/share/mise-runtime/lib/storage-paths.lua",
+      "passed": true
+    },
+    {
+      "target": "/usr/share/mise-runtime/lib/download-progress.lua",
+      "passed": true
+    },
+    {
+      "target": "/www/luci-static/resources/mise/app.js",
+      "passed": true
+    },
+    {
+      "target": "/www/luci-static/resources/mise/style.css",
+      "passed": true
+    }
+  ],
+  "passed": true,
+  "scope": "exact bytes/modes from explicit development deployment; not package ownership/dependency verification"
+}

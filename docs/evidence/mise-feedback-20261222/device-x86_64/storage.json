@@ -1,0 +1,27 @@
+{
+  "details": {
+    "/mnt/data_md1p1/Configs/Runtime": {
+      "free_bytes": 4894261248,
+      "filesystem": "ext4",
+      "total_bytes": 8333856768,
+      "available": true,
+      "mount": "/mnt/data_md1p1",
+      "recommended": true,
+      "reason": "available"
+    },
+    "/mnt/data_md1p1/Configs/Runtime-feedback-20261222-012314": {
+      "free_bytes": 4894261248,
+      "filesystem": "ext4",
+      "total_bytes": 8333856768,
+      "available": true,
+      "recommended": false,
+      "mount": "/mnt/data_md1p1"
+    }
+  },
+  "storage_default": "/mnt/data_md1p1/Configs/Runtime",
+  "passed": true,
+  "storage_paths": [
+    "/mnt/data_md1p1/Configs/Runtime-feedback-20261222-012314",
+    "/mnt/data_md1p1/Configs/Runtime"
+  ]
+}

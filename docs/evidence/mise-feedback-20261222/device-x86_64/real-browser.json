@@ -1,0 +1,29 @@
+{
+  "passed": true,
+  "host": "192.168.30.7",
+  "scope": "real authenticated LuCI, installed backend, test-owned repository, real downloads/Go install",
+  "checks": [
+    {
+      "name": "real LuCI first-use storage selection; capacity and cache guide",
+      "passed": true
+    },
+    {
+      "name": "actual download bytes and average speed reach authenticated UI; UI cancel removes processes",
+      "passed": true
+    },
+    {
+      "name": "real integrity failure is labeled at download stage; candidate is cleaned",
+      "passed": true
+    },
+    {
+      "name": "production Go install verifies and publishes fixed entry; cache hit has no stale progress",
+      "passed": true
+    },
+    {
+      "name": "real readonly session and desktop/mobile light-dark layouts",
+      "passed": true
+    }
+  ],
+  "errors": [],
+  "configuration_restored": true
+}

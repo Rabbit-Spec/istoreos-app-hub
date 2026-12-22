@@ -1,0 +1,219 @@
+{
+  "acceleration": true,
+  "arch": "x86_64",
+  "cache_bytes": 137617482,
+  "capabilities": {
+    "go": {
+      "enabled": true
+    },
+    "java": {
+      "enabled": false,
+      "reason": "此语言的设备适配尚未启用"
+    },
+    "node": {
+      "enabled": true
+    },
+    "python": {
+      "enabled": true
+    },
+    "rust": {
+      "enabled": false,
+      "reason": "此语言的设备适配尚未启用"
+    },
+    "zig": {
+      "enabled": true
+    }
+  },
+  "catalog_revision": "7fedeb125d490630f5e3e0cd57018088faaa8cac68798596066fce46b99d0821",
+  "default_library": "glibc-2.39-ubuntu8-gcc12-legal1-r1-x86_64",
+  "default_paths": {},
+  "default_pins": {},
+  "defaults": {
+    "go": null,
+    "java": null,
+    "node": null,
+    "python": null,
+    "rust": null,
+    "zig": null
+  },
+  "defaults_known": {
+    "go": true,
+    "java": true,
+    "node": true,
+    "python": true,
+    "rust": true,
+    "zig": true
+  },
+  "free_bytes": 4756570112,
+  "free_inodes": 336547,
+  "gateway": true,
+  "libraries": [],
+  "library_references": {},
+  "managed_home": "/mnt/data_md1p1/Configs/Runtime-feedback-20261222-012314/home",
+  "measurements": {},
+  "online": true,
+  "path": "/mnt/data_md1p1/Configs/Runtime-feedback-20261222-012314",
+  "revision": 0,
+  "runtimes": [],
+  "schema_version": 1,
+  "storage_default": "/mnt/data_md1p1/Configs/Runtime",
+  "storage_details": {
+    "/mnt/data_md1p1/Configs/Runtime": {
+      "available": true,
+      "filesystem": "ext4",
+      "free_bytes": 4756570112,
+      "mount": "/mnt/data_md1p1",
+      "reason": "available",
+      "recommended": true,
+      "total_bytes": 8333856768
+    },
+    "/mnt/data_md1p1/Configs/Runtime-feedback-20261222-012314": {
+      "available": true,
+      "filesystem": "ext4",
+      "free_bytes": 4756570112,
+      "mount": "/mnt/data_md1p1",
+      "recommended": false,
+      "total_bytes": 8333856768
+    }
+  },
+  "storage_locked": false,
+  "storage_paths": [
+    "/mnt/data_md1p1/Configs/Runtime-feedback-20261222-012314",
+    "/mnt/data_md1p1/Configs/Runtime"
+  ],
+  "tasks": [
+    {
+      "cleaned": true,
+      "final_status": "success",
+      "finished": 1797902835,
+      "id": "task-1797902818-aaf04d98f2eebea93784f682",
+      "kind": "install",
+      "logs": [
+        "2026-12-22T01:26:58Z download\n  % Total    % Received % Xferd  Average Speed  Time    Time    Time   Current\n                                 Dload  Upload  Total   Spent   Left   Speed\n\r  0      0   0      0   0      0      0      0                              0\r  6 63.83M   6  4.26M   0      0  3.71M      0   00:17   00:01   00:16  3.71M\r 13 63.83M  13  8.50M   0      0  3.84M      0   00:16   00:02   00:14  3.84M\r 19 63.83M  19 12.75M   0      0  3.89M      0   00:16   00:03   00:13  3.89M\r 26 63.83M  26 17.00M   0      0  3.91M      0   00:16   00:04   00:12  3.92M\r 33 63.83M  33 21.25M   0      0  3.93M      0   00:16   00:05   00:11  3.93M\r 39 63.83M  39 25.51M   0      0  3.94M      0   00:16   00:06   00:10  3.99M\r 46 63.83M  46 29.76M   0      0  3.95M      0   00:16   00:07   00:09  3.99M\r 53 63.83M  53 34.01M   0      0  3.95M      0   00:16   00:08   00:08  3.99M\r 59 63.83M  59 38.26M   0      0  3.96M      0   00:16   00:09   00:07  3.99M\r 66 63.83M  66 42.51M   0      0  3.96M      0   00:16   00:10   00:06  3.99M\r 73 63.83M  73 46.77M   0      0  3.96M      0   00:16   00:11   00:05  4.00M\r 79 63.83M  79 51.02M   0      0  3.97M      0   00:16   00:12   00:04  4.00M\r 86 63.83M  86 55.27M   0      0  3.97M      0   00:16   00:13   00:03  3.99M\r 93 63.83M  93 59.52M   0      0  3.97M      0   00:16   00:14   00:02  4.00M\r 99 63.83M  99 63.77M   0      0  3.98M      0   00:16   00:16          4.02M\r100 63.83M 100 63.83M   0      0  3.97M      0   00:16   00:16          4.02M\r100 63.83M 100 63.83M   0      0  3.97M      0   00:16   00:16          4.02M\r100 63.83M 100 63.83M   0      0  3.97M      0   00:16   00:16          4.02M\n2026-12-22T01:27:15Z committed\n"
+      ],
+      "owner": {
+        "boot": "075aca12-a4cd-4fcc-a209-2b5ebcb56938",
+        "group": 22800,
+        "id": "task-1797902818-aaf04d98f2eebea93784f682",
+        "parent": 22798,
+        "pid": 22800,
+        "session": 22800,
+        "start": "5714216",
+        "state": "R"
+      },
+      "phase": "committed",
+      "plan": {
+        "entry": "go-1.26.10-x86_64-native-upstream1",
+        "instance": "go-1.26.10-x86_64-native-upstream1-d0421aa2fa11b520c016df6c286638afbdc2228f93742e0f54fcf5000ce10861",
+        "source": "origin"
+      },
+      "result": {
+        "bytes": 66936659,
+        "downloaded": true,
+        "sha256": "ccfe7ae822d2c2f41f4fe7c956199967a4dac22d0ee0d2b2bfdb440aab3b20c5"
+      },
+      "schema_version": 1,
+      "started": 1797902818,
+      "status": "success"
+    },
+    {
+      "cleaned": true,
+      "final_status": "success",
+      "finished": 1797902714,
+      "id": "task-1797902713-3e0075f425c45731fc26acd2",
+      "kind": "install",
+      "logs": [
+        "2026-12-22T01:25:13Z download\n[plan] supported=true candidates=origin,admin_proxy origin is supported by domainfold\n[race] origin 8.7MB/s\n[race] selected origin\n[download] 1.0MB/67.4MB 1.5% avg 2.4GB/s eta 0s\n[done] /mnt/data_md1p1/Configs/Runtime-feedback-20261222-012314/work/task-1797902713-3e0075f425c45731fc26acd2/download.part 67.4MB avg 111.2MB/s\ndownload ok: strategy=adaptive_direct selected=origin size=67.4MB avg=111.2MB/s output=/mnt/data_md1p1/Configs/Runtime-feedback-20261222-012314/work/task-1797902713-3e0075f425c45731fc26acd2/download.part\n2026-12-22T01:25:14Z committed\n"
+      ],
+      "owner": {
+        "boot": "075aca12-a4cd-4fcc-a209-2b5ebcb56938",
+        "group": 20776,
+        "id": "task-1797902713-3e0075f425c45731fc26acd2",
+        "parent": 20774,
+        "pid": 20776,
+        "session": 20776,
+        "start": "5703701",
+        "state": "R"
+      },
+      "phase": "committed",
+      "plan": {
+        "entry": "go-1.27.4-x86_64-native-upstream1",
+        "instance": "go-1.27.4-x86_64-native-upstream1-51d304294ca856b1bd2349f1a4e5f6967fa34546b5fa82405d72cacfb75a56e1",
+        "source": "ks-cli"
+      },
+      "result": {
+        "bytes": 70680823,
+        "downloaded": true,
+        "sha256": "7226736c2339719cda28fbf3a54d71aa63bcefe376e98cef00034268dab24840"
+      },
+      "schema_version": 1,
+      "started": 1797902713,
+      "status": "success"
+    },
+    {
+      "cleaned": true,
+      "final_status": "success",
+      "finished": 1797902713,
+      "id": "task-1797902712-98fc1b3ac6268444dbef9532",
+      "kind": "install",
+      "logs": [
+        "2026-12-22T01:25:12Z download\n  % Total    % Received % Xferd  Average Speed  Time    Time    Time   Current\n                                 Dload  Upload  Total   Spent   Left   Speed\n\r  0      0   0      0   0      0      0      0                              0\r100 63.83M 100 63.83M   0      0 83.76M      0                              0\r100 63.83M 100 63.83M   0      0 83.76M      0                              0\r100 63.83M 100 63.83M   0      0 83.75M      0                              0\n2026-12-22T01:25:13Z committed\n"
+      ],
+      "owner": {
+        "boot": "075aca12-a4cd-4fcc-a209-2b5ebcb56938",
+        "group": 20722,
+        "id": "task-1797902712-98fc1b3ac6268444dbef9532",
+        "parent": 20720,
+        "pid": 20722,
+        "session": 20722,
+        "start": "5703561",
+        "state": "R"
+      },
+      "phase": "committed",
+      "plan": {
+        "entry": "go-1.26.10-x86_64-native-upstream1",
+        "instance": "go-1.26.10-x86_64-native-upstream1-d0421aa2fa11b520c016df6c286638afbdc2228f93742e0f54fcf5000ce10861",
+        "source": "origin"
+      },
+      "result": {
+        "bytes": 66936659,
+        "downloaded": true,
+        "sha256": "ccfe7ae822d2c2f41f4fe7c956199967a4dac22d0ee0d2b2bfdb440aab3b20c5"
+      },
+      "schema_version": 1,
+      "started": 1797902712,
+      "status": "success"
+    },
+    {
+      "cleaned": true,
+      "final_status": "canceled",
+      "finished": 1797902687,
+      "id": "task-1797902686-932901d23924be6be09e3455",
+      "kind": "install",
+      "logs": [
+        "2026-12-22T01:24:47Z download\n  % Total    % Received % Xferd  Average Speed  Time    Time    Time   Current\n                                 Dload  Upload  Total   Spent   Left   Speed\n\r  0      0   0      0   0      0      0      0                              0"
+      ],
+      "owner": {
+        "boot": "075aca12-a4cd-4fcc-a209-2b5ebcb56938",
+        "group": 20151,
+        "id": "task-1797902686-932901d23924be6be09e3455",
+        "parent": 20149,
+        "pid": 20151,
+        "session": 20151,
+        "start": "5701055",
+        "state": "R"
+      },
+      "phase": "download",
+      "plan": {
+        "entry": "go-1.26.10-x86_64-native-upstream1",
+        "instance": "go-1.26.10-x86_64-native-upstream1-d0421aa2fa11b520c016df6c286638afbdc2228f93742e0f54fcf5000ce10861",
+        "source": "origin"
+      },
+      "result": "Canceled and cleaned",
+      "schema_version": 1,
+      "started": 1797902687,
+      "status": "canceled"
+    }
+  ],
+  "warnings": []
+}

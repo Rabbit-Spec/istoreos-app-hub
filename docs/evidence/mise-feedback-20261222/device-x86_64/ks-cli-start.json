@@ -1,0 +1,11 @@
+{
+  "id": "task-1797902713-3e0075f425c45731fc26acd2",
+  "source": "ks-cli",
+  "artifact": {
+    "bytes": 70680823,
+    "strip": 1,
+    "format": "tar.gz",
+    "sha256": "7226736c2339719cda28fbf3a54d71aa63bcefe376e98cef00034268dab24840",
+    "url": "https://dl.google.com/go/go1.27.4.linux-amd64.tar.gz"
+  }
+}

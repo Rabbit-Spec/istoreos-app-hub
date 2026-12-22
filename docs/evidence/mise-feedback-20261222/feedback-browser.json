@@ -1,0 +1,35 @@
+{
+  "passed": true,
+  "scope": "local production bundle with fixture HTTP backend; not real device acceptance",
+  "checks": [
+    {
+      "name": "production bundle renders bytes/percent/average speed; opening page is read-only",
+      "passed": true
+    },
+    {
+      "name": "unknown total is indeterminate; verification does not imply installation completed",
+      "passed": true
+    },
+    {
+      "name": "cancel action clears progress and preserves a terminal task",
+      "passed": true
+    },
+    {
+      "name": "failure shows actual failed stage and offers explicit recheck",
+      "passed": true
+    },
+    {
+      "name": "disk metadata and cache scope render; selected disk is unchanged",
+      "passed": true
+    },
+    {
+      "name": "legacy backend remains usable without new optional fields",
+      "passed": true
+    },
+    {
+      "name": "read-only session cannot cancel; mobile light/dark layout has no horizontal overflow",
+      "passed": true
+    }
+  ],
+  "errors": []
+}

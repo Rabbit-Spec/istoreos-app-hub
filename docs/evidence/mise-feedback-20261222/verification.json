@@ -1,0 +1,285 @@
+{
+  "passed": true,
+  "rounds_used": 2,
+  "round_limit": 3,
+  "round_1": {
+    "result": "test runner could not load existing TypeScript parameter properties; backend/build/browser checks passed",
+    "fix": "Enable Node built-in TypeScript transformation for test entry"
+  },
+  "round_2": {
+    "result": "passed",
+    "additional_checks": "metadata changes during sampling; incomplete filesystem statistics; exact source/build synchronization"
+  },
+  "frontend_unit_tests": {
+    "passed": 65,
+    "failed": 0,
+    "scope": "npm test, includes fixture models, local wrap/CPython tests and production LiveService/feedback tests"
+  },
+  "frontend_typecheck": "passed",
+  "production_build": "passed",
+  "dependency_floors_checked": 13,
+  "assets": {
+    "app.js": {
+      "bytes": 117684,
+      "sha256": "b31e4f20241dc6c204f25933e43e5a9e164c39944dc848da05eb5b130bc30ceb"
+    },
+    "style.css": {
+      "bytes": 29203,
+      "sha256": "8213620ce2e65db163e57b4523bf55158292d745642c7f8e85801e4e60994558"
+    }
+  },
+  "checks": [
+    {
+      "name": "synchronized mise-runtime/Makefile",
+      "passed": true
+    },
+    {
+      "name": "synchronized mise-runtime/src/exec-user.c",
+      "passed": true
+    },
+    {
+      "name": "synchronized mise-runtime/src/python-launch.c",
+      "passed": true
+    },
+    {
+      "name": "synchronized mise-runtime/files/node-loader.cjs",
+      "passed": true
+    },
+    {
+      "name": "synchronized mise-runtime/files/python-venv.py",
+      "passed": true
+    },
+    {
+      "name": "synchronized mise-runtime/files/python-launch.lua",
+      "passed": true
+    },
+    {
+      "name": "synchronized mise-runtime/files/mise-runtime",
+      "passed": true
+    },
+    {
+      "name": "synchronized mise-runtime/files/catalog.json",
+      "passed": true
+    },
+    {
+      "name": "synchronized mise-runtime/files/npm.json",
+      "passed": true
+    },
+    {
+      "name": "synchronized mise-runtime/files/python-openssl.cnf",
+      "passed": true
+    },
+    {
+      "name": "synchronized mise-runtime/files/main.lua",
+      "passed": true
+    },
+    {
+      "name": "synchronized mise-runtime/files/execute.lua",
+      "passed": true
+    },
+    {
+      "name": "synchronized mise-runtime/files/licenses/sources.json",
+      "passed": true
+    },
+    {
+      "name": "synchronized mise-runtime/files/licenses/GCC-exception-3.1.txt",
+      "passed": true
+    },
+    {
+      "name": "synchronized mise-runtime/files/licenses/LGPL-2.1.txt",
+      "passed": true
+    },
+    {
+      "name": "synchronized mise-runtime/files/licenses/GPL-3.0.txt",
+      "passed": true
+    },
+    {
+      "name": "synchronized mise-runtime/files/lib/python.lua",
+      "passed": true
+    },
+    {
+      "name": "synchronized mise-runtime/files/lib/contract.lua",
+      "passed": true
+    },
+    {
+      "name": "synchronized mise-runtime/files/lib/status.lua",
+      "passed": true
+    },
+    {
+      "name": "synchronized mise-runtime/files/lib/store.lua",
+      "passed": true
+    },
+    {
+      "name": "synchronized mise-runtime/files/lib/dependencies.lua",
+      "passed": true
+    },
+    {
+      "name": "synchronized mise-runtime/files/lib/registration.lua",
+      "passed": true
+    },
+    {
+      "name": "synchronized mise-runtime/files/lib/network.lua",
+      "passed": true
+    },
+    {
+      "name": "synchronized mise-runtime/files/lib/storage-paths.lua",
+      "passed": true
+    },
+    {
+      "name": "synchronized mise-runtime/files/lib/libraries.lua",
+      "passed": true
+    },
+    {
+      "name": "synchronized mise-runtime/files/lib/defaults.lua",
+      "passed": true
+    },
+    {
+      "name": "synchronized mise-runtime/files/lib/artifacts.lua",
+      "passed": true
+    },
+    {
+      "name": "synchronized mise-runtime/files/lib/active-root.lua",
+      "passed": true
+    },
+    {
+      "name": "synchronized mise-runtime/files/lib/system.lua",
+      "passed": true
+    },
+    {
+      "name": "synchronized mise-runtime/files/lib/wire.lua",
+      "passed": true
+    },
+    {
+      "name": "synchronized mise-runtime/files/lib/dependency-client.lua",
+      "passed": true
+    },
+    {
+      "name": "synchronized mise-runtime/files/lib/native.lua",
+      "passed": true
+    },
+    {
+      "name": "synchronized mise-runtime/files/lib/tasks.lua",
+      "passed": true
+    },
+    {
+      "name": "synchronized mise-runtime/files/lib/adapters.lua",
+      "passed": true
+    },
+    {
+      "name": "synchronized mise-runtime/files/lib/execution.lua",
+      "passed": true
+    },
+    {
+      "name": "synchronized mise-runtime/files/lib/settings.lua",
+      "passed": true
+    },
+    {
+      "name": "synchronized mise-runtime/files/lib/download-progress.lua",
+      "passed": true
+    },
+    {
+      "name": "synchronized mise-runtime/files/native/bin/uci",
+      "passed": true
+    },
+    {
+      "name": "synchronized luci-app-mise/Makefile",
+      "passed": true
+    },
+    {
+      "name": "synchronized luci-app-mise/root/usr/share/mise/mise-plugin.json",
+      "passed": true
+    },
+    {
+      "name": "synchronized luci-app-mise/root/usr/share/mise/register-desktop.sh",
+      "passed": true
+    },
+    {
+      "name": "synchronized luci-app-mise/root/usr/share/rpcd/acl.d/luci-app-mise.json",
+      "passed": true
+    },
+    {
+      "name": "synchronized luci-app-mise/luasrc/controller/mise.lua",
+      "passed": true
+    },
+    {
+      "name": "synchronized luci-app-mise/luasrc/view/mise/index.htm",
+      "passed": true
+    },
+    {
+      "name": "synchronized luci-app-mise/luasrc/model/mise/transport.lua",
+      "passed": true
+    },
+    {
+      "name": "synchronized luci-app-mise/htdocs/luci-static/resources/mise/LICENSE.vue",
+      "passed": true
+    },
+    {
+      "name": "synchronized luci-app-mise/htdocs/luci-static/resources/mise/LICENSE.quickstart",
+      "passed": true
+    },
+    {
+      "name": "synchronized luci-app-mise/htdocs/luci-static/resources/mise/style.css",
+      "passed": true
+    },
+    {
+      "name": "synchronized luci-app-mise/htdocs/luci-static/resources/mise/app.js",
+      "passed": true
+    },
+    {
+      "name": "synchronized luci-app-mise/htdocs/luci-static/resources/mise/logo.svg",
+      "passed": true
+    },
+    {
+      "name": "metadata synchronized",
+      "passed": true
+    },
+    {
+      "name": "removed legacy package remains absent",
+      "passed": true
+    },
+    {
+      "name": "istoreos-app-hub diff whitespace",
+      "passed": true
+    },
+    {
+      "name": "openwrt-app-actions diff whitespace",
+      "passed": true
+    },
+    {
+      "name": "openwrt-app-meta diff whitespace",
+      "passed": true
+    },
+    {
+      "name": "production build excludes design service",
+      "passed": true
+    },
+    {
+      "name": "backend checks pass",
+      "passed": true
+    },
+    {
+      "name": "browser checks pass",
+      "passed": true
+    },
+    {
+      "name": "build output synchronized app.js",
+      "passed": true
+    },
+    {
+      "name": "build output synchronized style.css",
+      "passed": true
+    }
+  ],
+  "limitations": [
+    "No IPK/APK package build",
+    "Browser uses production bundle with fixture HTTP backend; download/storage Lua tests use system adapters",
+    "Progress is per artifact; missing total or buffered downloader output remains indeterminate/waiting, not whole-install percentage",
+    "x86_64 real-device follow-up passed; aarch64 and package-level acceptance remain untested"
+  ],
+  "device_validation": {
+    "passed": true,
+    "host": "192.168.30.7",
+    "arch": "x86_64",
+    "report": "device-x86_64/summary.json"
+  }
+}

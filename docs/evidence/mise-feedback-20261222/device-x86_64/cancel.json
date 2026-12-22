@@ -1,0 +1,15 @@
+{
+  "command_journals_cleared": true,
+  "observation": {
+    "received_bytes": 7446528,
+    "filename": "go1.26.10.linux-amd64.tar.gz",
+    "total_bytes": 66936659,
+    "stage": "download",
+    "source": "origin"
+  },
+  "work_removed": true,
+  "id": "task-1797902686-932901d23924be6be09e3455",
+  "lock_removed": true,
+  "passed": true,
+  "status": "canceled"
+}

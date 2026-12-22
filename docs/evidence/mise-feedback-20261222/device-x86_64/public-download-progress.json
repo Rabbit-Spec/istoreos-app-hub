@@ -1,0 +1,8 @@
+{
+  "average_bytes_per_second": 4458340.5,
+  "filename": "go1.26.10.linux-amd64.tar.gz",
+  "received_bytes": 8916681,
+  "source": "origin",
+  "stage": "download",
+  "total_bytes": 66936659
+}

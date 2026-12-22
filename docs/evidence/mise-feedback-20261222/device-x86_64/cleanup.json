@@ -1,0 +1,11 @@
+{
+  "runtimes_remaining": 0,
+  "work_directories_remaining": 0,
+  "cache_files_remaining": 0,
+  "configuration_unchanged": true,
+  "config_sha256": "c62bc370d37f86ee3040c0ed90ed737926cb58572c999119a6402e230a6389cf",
+  "routing_restored": true,
+  "passed": true,
+  "lock_removed": true,
+  "fault_backup_absent": true
+}

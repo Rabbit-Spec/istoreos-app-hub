@@ -1,0 +1,33 @@
+{
+  "round": 2,
+  "scope": "local Lua contracts and download/storage/status with test system adapters; not device acceptance",
+  "passed": true,
+  "results": [
+    {
+      "test": "download-feedback.lua",
+      "passed": true,
+      "output": "PASS download observations: origin/ks-cli, bytes, speed, unknown total, cache, completion, corrupt metadata, read-only polling and write failure\n"
+    },
+    {
+      "test": "status-feedback.lua",
+      "passed": true,
+      "output": "PASS public status: optional disk details; progress only for live running tasks, no task mutation\n"
+    },
+    {
+      "test": "storage-paths.lua",
+      "passed": true,
+      "output": "PASS no disks has no /root or invented fallback\nPASS one sorted option per usable disk; no containers or system overlay\nPASS QuickStart configured folder is preferred on a usable disk\nPASS existing custom directory is retained without changing recommendation\nPASS current directory and proposed path are deduplicated\nPASS invalid or unmounted preference cannot replace safe disk recommendation\nPASS canonical storage validator can reject unsafe parent directories\nPASS optional details show actual capacity and configuration recommendation\nPASS unreadable capacity does not change choices or default; offline current is retained\nPASS incomplete filesystem statistics omit capacity without failing the page\npassed=10\n"
+    },
+    {
+      "test": "contract.lua",
+      "passed": true,
+      "output": "ok 1 catalog entry\nok 2 npm variant has distinct identity\nok 3 library revision has distinct identity\nok 4 artifact digest has distinct identity\nok 5 no implicit GNU library\nok 6 musl cannot take GNU library\nok 7 reject path \"/root/runtime\"\nok 8 reject path \"/tmp/runtime\"\nok 9 reject path \"/mnt\"\nok 10 reject path \"/mnt/a/../b\"\nok 11 reject path \"/mnt/a/./b\"\nok 12 reject path \"/mnt//a\"\nok 13 reject path \"/mnt/a/\"\nok 14 reject path \"/mnt/a\\\nb\"\nok 15 reject path \"/mnt/a;touch\"\nok 16 valid persistent path\nok 17 reject catalog mismatch\nok 18 reject catalog mismatch\nok 19 reject catalog mismatch\nok 20 reject catalog mismatch\nok 21 reject catalog mismatch\nok 22 reject catalog mismatch\nok 23 reject catalog mismatch\nok 24 unknown field rejected\nok 25 HTTP artifact rejected\nok 26 URL userinfo rejected\nok 27 non Node npm rejected\nok 28 Java build identity\nok 29 unavailable requires reason\nok 30 explicit source required\nok 31 pip independent choice rejected\nok 32 global default mutation rejected\nok 33 arbitrary shell rejected\nok 34 boolean settings required\nok 35 valid read request\nok 36 valid bounded plan\nok 37 stale plan\nok 38 expired plan\nok 39 future plan\nok 40 lifetime bounded\nok 41 binding pins app instance\nok 42 binding does not select global\nok 43 verified receipt\nok 44 unknown capability cannot claim verified\nok 45 receipt cannot alter instance\nok 46 receipt cannot alter library\nok 47 receipt cannot alter digest\nok 48 receipt cannot set registry alias\nok 49 unverified receipt records unknown probe\nok 50 Rust registration bypasses rustup backend\nok 51 ensure requires exact entry and explicit network source\nok 52 library repair accepts only fixed identifiers and explicit source\npassed=52\n"
+    },
+    {
+      "test": "Lua 5.1 syntax",
+      "passed": true,
+      "files": 24,
+      "output": ""
+    }
+  ]
+}

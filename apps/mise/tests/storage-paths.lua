@@ -2,8 +2,9 @@
 package.path=arg[1]..'/?.lua;'..package.path
 local contract=require('contract')
 local mounts,rejected='',{}
-package.loaded.system={read=function(path)assert(path=='/proc/mounts');return mounts end}
-package.loaded.store={validate=function(path)contract.path(path);assert(not rejected[path])end}
+local broken={}
+package.loaded.system={read=function(path)assert(path=='/proc/mounts');return mounts end,fs={statvfs=function(path)if broken[path]then error('disk removed')end;return{blocks=2097152,frsize=4096}end}}
+package.loaded.store={validate=function(path)contract.path(path);assert(not rejected[path]);return{mount={point=assert(path:match('^(/mnt/[^/]+)')),kind='ext4'},free_bytes=3221225472}end}
 package.loaded.wire={array=function(v)return v or{}end}
 local paths=require('storage-paths');local n=0
 local function test(name,fn)fn();n=n+1;print('PASS '..name)end
@@ -43,5 +44,26 @@ end)
 test('canonical storage validator can reject unsafe parent directories',function()
   rejected['/mnt/a/Configs/Runtime']=true
   local p,d=paths.discover('');equal(p,{'/mnt/b/Configs/Runtime'});assert(d==p[1])
+end)
+test('optional details show actual capacity and configuration recommendation',function()
+  rejected={}
+  local p,d,info=paths.discover('','/mnt/b/CustomConfigs')
+  assert(d=='/mnt/b/CustomConfigs/Runtime'and info[d].reason=='configured')
+  assert(info[p[1]].total_bytes==8589934592 and info[p[1]].free_bytes==3221225472)
+  assert(info[p[1]].filesystem=='ext4'and info[p[1]].mount=='/mnt/b')
+end)
+test('unreadable capacity does not change choices or default; offline current is retained',function()
+  broken['/mnt/b']=true
+  rejected['/mnt/offline/ExistingRuntime']=true
+  local p,d,info=paths.discover('/mnt/offline/ExistingRuntime')
+  assert(d=='/mnt/a/Configs/Runtime'and #p==3)
+  assert(info['/mnt/b/Configs/Runtime'].total_bytes==nil)
+  assert(info[p[1]].available==false and info[p[1]].reason=='unavailable')
+end)
+test('incomplete filesystem statistics omit capacity without failing the page',function()
+  package.loaded.system.fs.statvfs=function()return{}end
+  local p,d,info=paths.discover('')
+  assert(#p==2 and d=='/mnt/a/Configs/Runtime')
+  assert(info[d].available and info[d].total_bytes==nil)
 end)
 print('passed='..n)

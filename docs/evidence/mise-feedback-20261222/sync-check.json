@@ -1,0 +1,253 @@
+{
+  "passed": true,
+  "packages": {
+    "mise": {
+      "identical": true,
+      "count": 6,
+      "files": {
+        "Makefile": {
+          "sha256": "c7676653ad0a55dc66cd2c29a81205d393c67988c6d315f8588aad5aa92a23cd",
+          "executable": false
+        },
+        "files/mise.config": {
+          "sha256": "c62bc370d37f86ee3040c0ed90ed737926cb58572c999119a6402e230a6389cf",
+          "executable": false
+        },
+        "files/mise-exec": {
+          "sha256": "6aba8154b9da0d700114d219b4adabd5ba1f1c5c326eb404b16d83c515f1ca04",
+          "executable": false
+        },
+        "files/mise.uci-default": {
+          "sha256": "7ebb421b7e1fc17dbcd5e7c2937a64d0c408fcecf3b402e7683fd5d1b3c554a0",
+          "executable": false
+        },
+        "files/mise.sh": {
+          "sha256": "f5f0e777d5e8ebc7c7510a84ab693e7d1d640e10fa53fb8bb4fd32e278fcef6e",
+          "executable": false
+        },
+        "files/mise-istore": {
+          "sha256": "00b0b2766ffae5f07d3be22147d1b6cdaa0b55b5b0c16f1b8aec33b159b29b9c",
+          "executable": false
+        }
+      }
+    },
+    "mise-runtime": {
+      "identical": true,
+      "count": 38,
+      "files": {
+        "Makefile": {
+          "sha256": "d0c66c51829109597b8306889493373570e1e707bcde05e3b0ebcba07640df8e",
+          "executable": false
+        },
+        "src/exec-user.c": {
+          "sha256": "d7749a923472878d6ff1be01f27304d6347d84ede05983fd1b565be8337043e5",
+          "executable": false
+        },
+        "src/python-launch.c": {
+          "sha256": "16f50ee80b05ec9e0aab6aae08cdc2d1b1d96dcbd8b9050a5deb0469cbd094e7",
+          "executable": false
+        },
+        "files/node-loader.cjs": {
+          "sha256": "ddbc638299deb8f87d286ca929378302f812b957bd486ef60e3450cbef4a4e7b",
+          "executable": false
+        },
+        "files/python-venv.py": {
+          "sha256": "d3eeb45de144e594f8ffe77059963fb7729fbfea751b698bd855f5a8026816cb",
+          "executable": false
+        },
+        "files/python-launch.lua": {
+          "sha256": "89f9afe659caa6c3997dabc6ff78042f63a8cc49ff81e3cb4143ef9c2d386703",
+          "executable": false
+        },
+        "files/mise-runtime": {
+          "sha256": "fef1cef5d5a255c8405d22a120c22d17ccfbfb6a0eadcf589652cd40126f1f19",
+          "executable": false
+        },
+        "files/catalog.json": {
+          "sha256": "b1e4fea2d29b2d5fc9def3464daf128f5fbc792419937fe6f2a73e31d2e74c2b",
+          "executable": false
+        },
+        "files/npm.json": {
+          "sha256": "33757f6f8bed04dfc5c891ea43bb85cd5d25b23e8a1eda3f5329f47ba6789c92",
+          "executable": false
+        },
+        "files/python-openssl.cnf": {
+          "sha256": "ef1dd56712ebddf1c3bb45d08fd3dd9432b287c1f8d56825c9cec352d47e7337",
+          "executable": false
+        },
+        "files/main.lua": {
+          "sha256": "bc579d2c0fe70be89deb62810993f0f894f1a48db54f08902b81e5e9f1167dcd",
+          "executable": false
+        },
+        "files/execute.lua": {
+          "sha256": "506527c6a9e023e360d4bbdc64a62504f1376fb832cb6e50ba7cfeb9a44c29f9",
+          "executable": false
+        },
+        "files/licenses/sources.json": {
+          "sha256": "fa86560429f6f53d271cf7519dfcccd07de7ae316e14f6b25db93eaba18b0ef3",
+          "executable": false
+        },
+        "files/licenses/GCC-exception-3.1.txt": {
+          "sha256": "9d6b43ce4d8de0c878bf16b54d8e7a10d9bd42b75178153e3af6a815bdc90f74",
+          "executable": false
+        },
+        "files/licenses/LGPL-2.1.txt": {
+          "sha256": "20e50fe7aae3e56378ebf0417d9de904f55a0e61e4df315333e632a4d3555d95",
+          "executable": false
+        },
+        "files/licenses/GPL-3.0.txt": {
+          "sha256": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986",
+          "executable": false
+        },
+        "files/lib/python.lua": {
+          "sha256": "1f8bd04edf28b5721650f4937e6d74b31bd9df8d0a0c1242e6798e5e88750dbb",
+          "executable": false
+        },
+        "files/lib/contract.lua": {
+          "sha256": "e638b873d7ad00940969ad0b4c45d2cb87b8d3a55e83cb313540f8f06c6aad88",
+          "executable": false
+        },
+        "files/lib/status.lua": {
+          "sha256": "32edd6cdf24eb34a37502b15c098ef6e240849728715d49ce7a0a9e0aa148961",
+          "executable": false
+        },
+        "files/lib/store.lua": {
+          "sha256": "c204ddbaa7c4c6ff1fdb05450acff8aa50caf52e7a46cc83cc4ae3f563b819e1",
+          "executable": false
+        },
+        "files/lib/dependencies.lua": {
+          "sha256": "d86a29a80b4d59c8fd256143c95d992763c9af7bf39790221ec7d804caf65bb8",
+          "executable": false
+        },
+        "files/lib/registration.lua": {
+          "sha256": "af05b23c942a239c0586d2c705678accbf6467d12c9e9d5472349bc441980cea",
+          "executable": false
+        },
+        "files/lib/network.lua": {
+          "sha256": "f1f3af7242de4f3e205367b6fe89c51bdc1bbea135616c62532fdad57c3ec896",
+          "executable": false
+        },
+        "files/lib/storage-paths.lua": {
+          "sha256": "115abd5f5848d3d1e3fa4b7d0caa1e42e40bcf893ae1e9b5697c70e560eff003",
+          "executable": false
+        },
+        "files/lib/libraries.lua": {
+          "sha256": "464ea11205682baf10c22c40bba475535ddc015c6158596a7e6a43d48e09d323",
+          "executable": false
+        },
+        "files/lib/defaults.lua": {
+          "sha256": "070c840dbbc5d6bd71372786fc00727a81dd3b7cd9ffadde0853a356031a278f",
+          "executable": false
+        },
+        "files/lib/artifacts.lua": {
+          "sha256": "91d4dd49927e7867a05933dfad2e6ba99a8030eddeb07290e9b3a63d644c14ff",
+          "executable": false
+        },
+        "files/lib/active-root.lua": {
+          "sha256": "2bd6f35a54acc149af6e10cad2ccbcf41f59732ad1709f227bfa2f088441545a",
+          "executable": false
+        },
+        "files/lib/system.lua": {
+          "sha256": "6a69ae27177fe5a8f34cbb33721d3e1b216937902c37a6292d9d6ae356d3533d",
+          "executable": false
+        },
+        "files/lib/wire.lua": {
+          "sha256": "cdec9de747339a5e12ea099fba215222e35406cab01dbfb4d930bd0fe057f027",
+          "executable": false
+        },
+        "files/lib/dependency-client.lua": {
+          "sha256": "5e4bf2416c24382cbe03d849a157dfa403c097815fcbbe89db84a286a361c182",
+          "executable": false
+        },
+        "files/lib/native.lua": {
+          "sha256": "20dfff781071ab0dd57cc2b62065368b94518c301980213432ae1d6fd339c367",
+          "executable": false
+        },
+        "files/lib/tasks.lua": {
+          "sha256": "5f89c5b881467a4c09e3f0911d9e0feaf306cffb047f8d112a8c04d78e062689",
+          "executable": false
+        },
+        "files/lib/adapters.lua": {
+          "sha256": "ff43715e34b99619c4679a65465551263168ab3e00d63bb11aa2852df3a0e71b",
+          "executable": false
+        },
+        "files/lib/execution.lua": {
+          "sha256": "603ceab01d0af04949320be6e5890379aed34e5e612819641aee33f7d6f27afe",
+          "executable": false
+        },
+        "files/lib/settings.lua": {
+          "sha256": "a88d762c35649fd4350be35ddba2e51c9f64aab2d0efdb90c5102fc6b8b587f4",
+          "executable": false
+        },
+        "files/lib/download-progress.lua": {
+          "sha256": "65a6e139bd6e185308eb8d3fb98d01dd32164a309db59ab7018d01f38f7afa54",
+          "executable": false
+        },
+        "files/native/bin/uci": {
+          "sha256": "26d9afd173a478d1384cfdd7b9c04f0921f9b8559ec7f89956626289c471a5e7",
+          "executable": true
+        }
+      }
+    },
+    "luci-app-mise": {
+      "identical": true,
+      "count": 13,
+      "files": {
+        "Makefile": {
+          "sha256": "05eb86ac76e7027535ff18098f6d793d2ca7d34e6edb69af4d70b66abf2997ce",
+          "executable": false
+        },
+        "root/usr/share/mise/mise-plugin.json": {
+          "sha256": "eb8c622aa873d76bc8cda8e3423773d391c7f52978bb067842ee3655c9e1a26d",
+          "executable": false
+        },
+        "root/usr/share/mise/register-desktop.sh": {
+          "sha256": "fde7e358778369db3358328a9c14324b51b8b6fe93564285976d2e645909eb65",
+          "executable": true
+        },
+        "root/usr/share/rpcd/acl.d/luci-app-mise.json": {
+          "sha256": "29df44f8a596df973581b548360c2ad6def5341c63740522a4c2cf91580aeb14",
+          "executable": false
+        },
+        "root/usr/share/linkease/apps.d/40-mise.json": {
+          "link": "/usr/share/mise/mise-plugin.json"
+        },
+        "luasrc/controller/mise.lua": {
+          "sha256": "e545995c5a5cbc410d43ebd21f02e0806b164c777a8fa44bb035d8822ab51b6b",
+          "executable": false
+        },
+        "luasrc/view/mise/index.htm": {
+          "sha256": "25b58d493ebf8aaf553627b051c621bd3452d7e83960606ae74acff3fec1b436",
+          "executable": false
+        },
+        "luasrc/model/mise/transport.lua": {
+          "sha256": "f58a0493a2f19b14767c44cb667f637e49d95739e336106137c3d5b1834a4ce7",
+          "executable": false
+        },
+        "htdocs/luci-static/resources/mise/LICENSE.vue": {
+          "sha256": "1bb85cc9b13b81ef41c81c51866172fc345e0503c86726a6755b796590b70175",
+          "executable": false
+        },
+        "htdocs/luci-static/resources/mise/LICENSE.quickstart": {
+          "sha256": "526e92dfd56626d744ded5ba7189f9a875d2384209335225631749662eca4b74",
+          "executable": false
+        },
+        "htdocs/luci-static/resources/mise/style.css": {
+          "sha256": "8213620ce2e65db163e57b4523bf55158292d745642c7f8e85801e4e60994558",
+          "executable": false
+        },
+        "htdocs/luci-static/resources/mise/app.js": {
+          "sha256": "b31e4f20241dc6c204f25933e43e5a9e164c39944dc848da05eb5b130bc30ceb",
+          "executable": false
+        },
+        "htdocs/luci-static/resources/mise/logo.svg": {
+          "sha256": "4ccb1ea4bf6b206cd7d43860109f02167ff986d41bbbc8409ddb1802e92910da",
+          "executable": false
+        }
+      }
+    }
+  },
+  "scope": "Corresponding package contents; hub owns development sources/tests and actions owns feed packages",
+  "legacy_installer_absent": true,
+  "total_files": 57
+}
