@@ -601,7 +601,9 @@ apps:
         luci:
             - local: apps/portalbitrate/luci-app-portalbitrate
               remote: openwrt-app-actions/applications/luci-app-portalbitrate
-        meta: []
+        meta:
+            - local: apps/portalbitrate/app-meta-portalbitrate
+              remote: openwrt-app-meta/applications/app-meta-portalbitrate
     pve:
         services: []
         luci:
