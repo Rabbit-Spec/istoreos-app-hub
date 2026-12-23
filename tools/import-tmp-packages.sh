@@ -548,20 +548,30 @@ route_apk_apps() {
 prepare_branch() {
     cd "${repo_root}"
 
-    [ -z "$(git status --short --untracked-files=no)" ] || die "repo has tracked changes"
-    [ -z "$(git status --short --untracked-files=all -- bin/packages bin/apks)" ] || die "package directories have uncommitted changes"
+    [ "$(git config --bool core.sparseCheckout || true)" != true ] || \
+        die "repo uses sparse checkout; run git sparse-checkout disable before importing"
 
     echo "prepare branch ${branch_name} from origin/main"
-    if git show-ref --verify --quiet "refs/heads/${branch_name}"; then
-        die "local branch already exists: ${branch_name}"
-    fi
     if git ls-remote --exit-code --heads origin "refs/heads/${branch_name}" >/dev/null 2>&1; then
         die "remote branch already exists: ${branch_name}"
     fi
 
+    if git show-ref --verify --quiet "refs/heads/${branch_name}"; then
+        [ "$(git branch --show-current)" = "${branch_name}" ] || \
+            die "local branch already exists: ${branch_name}"
+        [ -z "$(git status --short --untracked-files=no -- . ':(exclude)bin/packages' ':(exclude)bin/apks')" ] || \
+            die "repo has tracked changes outside package directories"
+        git fetch origin main
+        [ "$(git rev-parse HEAD)" = "$(git rev-parse origin/main)" ] || \
+            die "local branch ${branch_name} is not at origin/main; refusing to resume"
+        echo "resume interrupted import on ${branch_name}"
+        return
+    fi
+
+    [ -z "$(git status --short --untracked-files=no)" ] || die "repo has tracked changes"
+    [ -z "$(git status --short --untracked-files=all -- bin/packages bin/apks)" ] || die "package directories have uncommitted changes"
+
     git fetch origin main
-    git switch main
-    git pull --ff-only origin main
     git switch -c "${branch_name}" origin/main
 }
 
