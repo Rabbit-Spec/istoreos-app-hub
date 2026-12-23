@@ -13,7 +13,7 @@
 {"id":"dockermanager","type":"native","depends":["dockermanager","luci-app-dockermanager"],"autoconf":true,"istorec":false,"init":false,"config":false,"luci":true}
 {"id":"dpanel","type":"docker","depends":["docker-deps","luci-app-dpanel","luci-i18n-dpanel-zh-cn"],"autoconf":true,"istorec":true,"init":false,"config":true,"luci":true}
 {"id":"drawio","type":"docker","depends":["docker-deps","luci-app-drawio","luci-i18n-drawio-zh-cn"],"autoconf":false,"istorec":true,"init":false,"config":true,"luci":true}
-{"id":"dsh","type":"docker","depends":["docker-deps","dsh","luci-app-dsh","luci-i18n-dsh-zh-cn"],"autoconf":true,"istorec":false,"init":false,"config":false,"luci":true}
+{"id":"dsh","type":"native","depends":["dsh-native","luci-app-dsh","luci-i18n-dsh-zh-cn"],"autoconf":true,"istorec":false,"init":false,"config":false,"luci":true}
 {"id":"emby","type":"docker","depends":["docker-deps","luci-app-emby","luci-i18n-emby-zh-cn"],"autoconf":true,"istorec":true,"init":false,"config":true,"luci":true}
 {"id":"excalidraw","type":"docker","depends":["docker-deps","luci-app-excalidraw","luci-i18n-excalidraw-zh-cn"],"autoconf":false,"istorec":true,"init":false,"config":true,"luci":true}
 {"id":"fastnet","type":"native","depends":["fastnet","luci-app-fastnet","luci-i18n-fastnet-zh-cn"],"autoconf":true,"istorec":false,"init":false,"config":false,"luci":true}
@@ -57,6 +57,7 @@
 {"id":"picoclaw","type":"native","depends":["luci-app-picoclaw-ng"],"autoconf":false,"istorec":false,"init":true,"config":true,"luci":true}
 {"id":"plex","type":"docker","depends":["docker-deps","luci-app-plex","luci-i18n-plex-zh-cn"],"autoconf":true,"istorec":true,"init":false,"config":true,"luci":true}
 {"id":"pve","type":"docker","depends":["docker-deps","luci-app-pve","luci-i18n-pve-zh-cn"],"autoconf":true,"istorec":true,"init":false,"config":true,"luci":true}
+{"id":"quarkopen","type":"native","depends":["luci-app-quarkopen","quarkopen"],"autoconf":false,"istorec":false,"init":false,"config":false,"luci":true}
 {"id":"rtbwmon","type":"native","depends":["luci-app-rtbwmon","luci-i18n-rtbwmon-zh-cn"],"autoconf":false,"istorec":false,"init":true,"config":false,"luci":true}
 {"id":"runmynas","type":"docker","depends":["docker-deps","luci-app-runmynas","luci-i18n-runmynas-zh-cn"],"autoconf":false,"istorec":true,"init":false,"config":true,"luci":true}
 {"id":"shadowrt","type":"docker","depends":["docker-deps","luci-app-shadowrt","luci-i18n-shadowrt-zh-cn"],"autoconf":false,"istorec":true,"init":false,"config":true,"luci":true}

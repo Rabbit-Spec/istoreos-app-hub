@@ -63,6 +63,7 @@ Auto-generated from `apps/*/app-meta-*/Makefile` via `make apps-catalog`.
 | picoclaw | PicoClaw 网关 | networking service | /cgi-bin/luci/admin/services/picoclaw | https://github.com/Gt841/luci-app-picoclaw-ng | PicoClaw 的图形管理面板，默认 Gateway 模式，需要时临时打开 Launcher 面板改配置。 |
 | plex | Plex影院 | multimedia net | /cgi-bin/luci/admin/services/plex | https://www.plex.tv/ | Plex是一个多媒体串流平台，可以让您方便地管理和串流您的媒体。 |
 | pve | Proxmox虚拟机(PVE) | system tool | /cgi-bin/luci/admin/services/pve | https://pve.proxmox.com/ | 运行在 iStoreOS 上面的 Proxmox(PVE) 虚拟机平台。 |
+| quarkopen | 夸克网盘直挂 | net storage | /cgi-bin/luci/admin/nas/quarkopen | https://github.com/LyricsGod/luci-app-quarkopen | 把夸克网盘通过开放 API 直挂为本地 FUSE 文件系统，支持目录/文件缓存、顺序预读、Jellyfin 友好，带 LuCI 管理界面与开机自启。 |
 | rtbwmon | 实时流量 | monitor net | /cgi-bin/luci/admin/status/rtbwmon | https://github.com/linkease/openwrt-app-actions/tree/main/applications/luci-app-rtbwmon | 实时查看客户端网速，无后台服务 |
 | runmynas | RunMyNAS自定义固件 | net tool | /cgi-bin/luci/admin/services/runmynas/pages/ | https://github.com/linkease/iStoreNAS | RunMyNAS可以让你根据自己的需要，自定义自己的 iStoreOS 系统。 |
 | shadowrt | ShadoWRT | system tool | /cgi-bin/luci/admin/services/shadowrt | https://www.istoreos.com | ShadoWRT（系统分身）可创建管理 iStoreOS/OpenWRT 的分身，分身可跟随本体升级且保留数据 |

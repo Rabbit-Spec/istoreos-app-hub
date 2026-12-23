@@ -993,6 +993,23 @@
     "meta_dir": "apps/pve/app-meta-pve"
   },
   {
+    "id": "quarkopen",
+    "title": "夸克网盘直挂",
+    "description": "把夸克网盘通过开放 API 直挂为本地 FUSE 文件系统，支持目录/文件缓存、顺序预读、Jellyfin 友好，带 LuCI 管理界面与开机自启。",
+    "description_en": "Mount Quark cloud drive as a local FUSE filesystem with caching, prefetch and a LuCI control panel.",
+    "tags": [
+      "net",
+      "storage"
+    ],
+    "website": "https://github.com/LyricsGod/luci-app-quarkopen",
+    "author": "LyricsGod",
+    "version": "1.4.6",
+    "release": "1",
+    "depends": "+quarkopen +luci-app-quarkopen",
+    "luci_entry": "/cgi-bin/luci/admin/nas/quarkopen",
+    "meta_dir": "apps/quarkopen/app-meta-quarkopen"
+  },
+  {
     "id": "rtbwmon",
     "title": "实时流量",
     "description": "实时查看客户端网速，无后台服务",

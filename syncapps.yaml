@@ -566,6 +566,16 @@ apps:
         meta:
             - local: apps/pve/app-meta-pve
               remote: openwrt-app-meta/applications/app-meta-pve
+    quarkopen:
+        services:
+            - local: apps/quarkopen/quarkopen
+              remote: openwrt-app-actions/applications/quarkopen
+        luci:
+            - local: apps/quarkopen/luci-app-quarkopen
+              remote: openwrt-app-actions/applications/luci-app-quarkopen
+        meta:
+            - local: apps/quarkopen/app-meta-quarkopen
+              remote: openwrt-app-meta/applications/app-meta-quarkopen
     quickstart:
         services:
             - local: apps/quickstart/quickstart
