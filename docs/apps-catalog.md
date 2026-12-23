@@ -4,6 +4,7 @@ Auto-generated from `apps/*/app-meta-*/Makefile` via `make apps-catalog`.
 
 | id | title | tags | luci | website | description |
 |---|---|---|---|---|---|
+| agent2api | Agent2API | ai net service | /cgi-bin/luci/admin/services/agent2api | https://github.com/aimod-cc/Agent2API | AI 路由网关与 Agent 客户端接管：统一模型接口、账号路由、网关密钥与请求报表。 |
 | agentflow | AgentFlow | ai dev service | /cgi-bin/luci/admin/services/agentflow | https://agentflow.geili.ai/ | AgentFlow 提供项目、编码代理与工程工作流编排 Web UI。 |
 | airconnect | AirConnect | multimedia net | /cgi-bin/luci/admin/services/airconnect | https://github.com/philippe44/AirConnect | 让 UPnP/Sonos 和 Chromecast 设备支持 AirPlay 音频串流 |
 | ap-modem | 访问AP/光猫 | net tool | /cgi-bin/luci/admin/network/ap_modem | https://github.com/linkease/openwrt-app-actions/tree/main/applications/luci-app-ap-modem | 让局域网客户端访问不同子网的AP或光猫（只支持 OpenWRT 21 以上） |
@@ -12,6 +13,7 @@ Auto-generated from `apps/*/app-meta-*/Makefile` via `make apps-catalog`.
 | chinesesubfinder | ChineseSubFinder中文字幕 | multimedia net | /cgi-bin/luci/admin/services/chinesesubfinder | https://github.com/allanpk716/ChineseSubFinder | ChineseSubFinder是一个中文字幕平台。 |
 | claude-code | Claude Code | ai dev | /cgi-bin/luci/admin/services/claude | https://code.claude.com/docs/ | 在 iStoreOS 上安装并通过浏览器终端运行 Anthropic Claude Code 编码代理。 |
 | clouddrive2 | CloudDrive2 | service tool | /cgi-bin/luci/admin/services/clouddrive2 | https://www.clouddrive2.com/ | CloudDrive 是一个强大的多云盘管理工具，为用户提供包含云盘本地挂载的一站式的多云盘解决方案。 |
+| cloudreve | Cloudreve 私有云盘 | nas service | /cgi-bin/luci/admin/nas/cloudreve | https://github.com/cloudreve/cloudreve | 支持多家存储驱动的自建网盘系统，Web 界面管理文件、分享、WebDAV。 |
 | codeserver | CodeServer | net tool | /cgi-bin/luci/admin/services/codeserver | https://coder.com/ | 一个在线版本的VSCode，可以在线开发。 |
 | codex | Codex | ai dev | /cgi-bin/luci/admin/services/codex | https://developers.openai.com/codex/cli | 在 iStoreOS 上安装并通过浏览器终端运行 OpenAI Codex 编码代理。 |
 | ddnsto | DDNSTO路由远程 | networking service | /cgi-bin/luci/admin/services/ddnsto | https://www.ddnsto.com/ | DDNSTO内网穿透，可以外网远程你的路由器 |

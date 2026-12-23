@@ -4,6 +4,7 @@ Auto-generated from `apps/*/app-meta-*/Makefile` via `make apps-catalog`.
 
 Format: `id — title — description`
 
+- agent2api — Agent2API — AI 路由网关与 Agent 客户端接管：统一模型接口、账号路由、网关密钥与请求报表。
 - agentflow — AgentFlow — AgentFlow 提供项目、编码代理与工程工作流编排 Web UI。
 - airconnect — AirConnect — 让 UPnP/Sonos 和 Chromecast 设备支持 AirPlay 音频串流
 - ap-modem — 访问AP/光猫 — 让局域网客户端访问不同子网的AP或光猫（只支持 OpenWRT 21 以上）
@@ -12,6 +13,7 @@ Format: `id — title — description`
 - chinesesubfinder — ChineseSubFinder中文字幕 — ChineseSubFinder是一个中文字幕平台。
 - claude-code — Claude Code — 在 iStoreOS 上安装并通过浏览器终端运行 Anthropic Claude Code 编码代理。
 - clouddrive2 — CloudDrive2 — CloudDrive 是一个强大的多云盘管理工具，为用户提供包含云盘本地挂载的一站式的多云盘解决方案。
+- cloudreve — Cloudreve 私有云盘 — 支持多家存储驱动的自建网盘系统，Web 界面管理文件、分享、WebDAV。
 - codeserver — CodeServer — 一个在线版本的VSCode，可以在线开发。
 - codex — Codex — 在 iStoreOS 上安装并通过浏览器终端运行 OpenAI Codex 编码代理。
 - ddnsto — DDNSTO路由远程 — DDNSTO内网穿透，可以外网远程你的路由器

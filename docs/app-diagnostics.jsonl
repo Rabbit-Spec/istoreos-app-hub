@@ -1,3 +1,4 @@
+{"id":"agent2api","type":"docker","depends":["docker-deps","luci-app-agent2api","luci-i18n-agent2api-zh-cn"],"autoconf":true,"istorec":true,"init":false,"config":true,"luci":true}
 {"id":"agentflow","type":"native","depends":["agentflow","luci-app-agentflow"],"autoconf":true,"istorec":false,"init":false,"config":false,"luci":true}
 {"id":"airconnect","type":"native","depends":["airconnect","luci-app-airconnect","luci-i18n-airconnect-zh-cn"],"autoconf":false,"istorec":false,"init":false,"config":false,"luci":true}
 {"id":"ap-modem","type":"native","depends":["luci-app-ap-modem","luci-i18n-ap-modem-zh-cn","luci-js-deps"],"autoconf":false,"istorec":false,"init":false,"config":false,"luci":true}
@@ -6,6 +7,7 @@
 {"id":"chinesesubfinder","type":"docker","depends":["docker-deps","luci-app-chinesesubfinder","luci-i18n-chinesesubfinder-zh-cn"],"autoconf":true,"istorec":true,"init":false,"config":true,"luci":true}
 {"id":"claude-code","type":"native","depends":["claude-code","luci-app-claude-code","luci-app-mise"],"autoconf":true,"istorec":false,"init":false,"config":false,"luci":true}
 {"id":"clouddrive2","type":"docker","depends":["docker-deps","luci-app-clouddrive2","luci-i18n-clouddrive2-zh-cn"],"autoconf":false,"istorec":true,"init":true,"config":true,"luci":true}
+{"id":"cloudreve","type":"native","depends":["luci-app-cloudreve","luci-i18n-cloudreve-zh-cn"],"autoconf":true,"istorec":false,"init":true,"config":true,"luci":true}
 {"id":"codeserver","type":"docker","depends":["docker-deps","luci-app-codeserver","luci-i18n-codeserver-zh-cn"],"autoconf":true,"istorec":true,"init":false,"config":true,"luci":true}
 {"id":"codex","type":"native","depends":["codex","luci-app-codex","luci-app-mise"],"autoconf":true,"istorec":false,"init":false,"config":false,"luci":true}
 {"id":"ddnsto","type":"native","depends":["ddnsto","luci-app-ddnsto","luci-i18n-ddnsto-zh-cn"],"autoconf":false,"istorec":false,"init":false,"config":false,"luci":true}

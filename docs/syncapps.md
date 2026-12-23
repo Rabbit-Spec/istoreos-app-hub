@@ -105,3 +105,37 @@ LEGACY_ROOT=.. make syncapps-all
 `make syncapps-app APP=...`。如果需要使用其他文件，可设置
 `SYNCAPPS_IGNORE_FILE=/path/to/file`；设置为空字符串可禁用忽略列表。若列表中
 存在 `syncapps.yaml` 未定义的应用 ID，同步会直接报错，以免拼写错误导致漏排除。
+
+### 新增源码的收录状态（2026-12-23）
+
+本次从 `openwrt-app-actions/applications` 补入 agent2api、casx、cloudreve、
+crossdesk、iconhub、portalbitrate、routelink、sweetreader 八个应用。
+包目录保持原名：`routelinkd` 与 `luci-app-routelink` 同属 `apps/routelink/`，
+`portalbitrate` 与其 LuCI 包同属 `apps/portalbitrate/`；百度网盘依赖的
+`baidusdk` 收录到已有的 `apps/baidudrive/`，作为额外的 services 映射。
+
+QuarkOpen 保留上游 1.4.6 的运行包、LuCI 包、元包及完整映射，不以 legacy 的旧配方覆盖。
+
+agent2api、cloudreve 已同步 `openwrt-app-meta` 中对应的元包，包含图标和配置脚本。
+以下应用在来源元数据仓库尚无对应的 `app-meta-*`，因此映射保留 `meta: []`：
+
+- casx
+- crossdesk
+- iconhub
+- portalbitrate
+- routelink
+- sweetreader
+
+这些应用已收录源码，但还不是具备完整软件中心元数据的上架条目。
+`make apps-catalog` 只索引已有 `app-meta-*` 的应用；源码清单以 `apps/`
+和 `syncapps.yaml` 为准。后续补充真实元包后，再添加 meta 映射并重新生成目录。
+来源的 `optimemachine`、`luci-app-optimemachine` 只有空目录，没有 Makefile 或源码，
+本次不建立应用条目。
+
+后续可按单应用映射预演拉取，例如：
+
+```bash
+LEGACY_ROOT=.. make syncapps-app APP=routelink DIRECTION=pull DRY=1
+```
+
+本次只补齐缺失包，保持来源代码和发布号，不改动已有包实现，不传播删除。

@@ -1,5 +1,23 @@
 [
   {
+    "id": "agent2api",
+    "title": "Agent2API",
+    "description": "AI 路由网关与 Agent 客户端接管：统一模型接口、账号路由、网关密钥与请求报表。",
+    "description_en": "AI routing gateway with Agent client takeover: unified model APIs, account routing, gateway keys and request reports.",
+    "tags": [
+      "ai",
+      "net",
+      "service"
+    ],
+    "website": "https://github.com/aimod-cc/Agent2API",
+    "author": "aimod-cc",
+    "version": "0.0.1",
+    "release": "20261118",
+    "depends": "+luci-app-agent2api +luci-i18n-agent2api-zh-cn +docker-deps",
+    "luci_entry": "/cgi-bin/luci/admin/services/agent2api",
+    "meta_dir": "apps/agent2api/app-meta-agent2api"
+  },
+  {
     "id": "agentflow",
     "title": "AgentFlow",
     "description": "AgentFlow 提供项目、编码代理与工程工作流编排 Web UI。",
@@ -135,6 +153,23 @@
     "depends": "+luci-app-clouddrive2 +luci-i18n-clouddrive2-zh-cn +docker-deps",
     "luci_entry": "/cgi-bin/luci/admin/services/clouddrive2",
     "meta_dir": "apps/clouddrive2/app-meta-clouddrive2"
+  },
+  {
+    "id": "cloudreve",
+    "title": "Cloudreve 私有云盘",
+    "description": "支持多家存储驱动的自建网盘系统，Web 界面管理文件、分享、WebDAV。",
+    "description_en": "Self-hosted cloud storage with multi-driver support, Web UI for file/share/WebDAV management.",
+    "tags": [
+      "nas",
+      "service"
+    ],
+    "website": "https://github.com/cloudreve/cloudreve",
+    "author": "wanvfx",
+    "version": "0.0.1",
+    "release": "2026092417",
+    "depends": "+luci-app-cloudreve +luci-i18n-cloudreve-zh-cn",
+    "luci_entry": "/cgi-bin/luci/admin/nas/cloudreve",
+    "meta_dir": "apps/cloudreve/app-meta-cloudreve"
   },
   {
     "id": "codeserver",
@@ -466,8 +501,8 @@
     ],
     "website": "https://kspeeder.com/",
     "author": "xiaobao",
-    "version": "0.9.1",
-    "release": "13",
+    "version": "0.9.2",
+    "release": "16",
     "depends": "+istoreenhance +luci-app-istoreenhance +luci-i18n-istoreenhance-zh-cn",
     "luci_entry": "/cgi-bin/luci/admin/services/istoreenhance",
     "meta_dir": "apps/istoreenhance/app-meta-istoreenhance"
@@ -583,8 +618,8 @@
     ],
     "website": "https://ai.koolcenter.com",
     "author": "koolcenter",
-    "version": "1.0.25",
-    "release": "16",
+    "version": "1.0.27",
+    "release": "2",
     "depends": "+luci-app-kaiplus +kaiplus +luci-i18n-kaiplus-zh-cn",
     "luci_entry": "/cgi-bin/luci/admin/services/kaiplus",
     "meta_dir": "apps/kaiplus/app-meta-kaiplus"
@@ -651,7 +686,7 @@
     "website": "https://www.linkease.com/",
     "author": "xiaobao",
     "version": "3.0.0",
-    "release": "4",
+    "release": "5",
     "depends": "+linkease-runtime-transition +linkease +luci-app-linkease +luci-lib-linkeasefile +luci-i18n-linkease-zh-cn",
     "luci_entry": "/cgi-bin/luci/admin/services/linkease",
     "meta_dir": "apps/linkease/app-meta-linkease"
@@ -667,8 +702,8 @@
     ],
     "website": "https://www.linkease.com/",
     "author": "xiaobao",
-    "version": "3.0.32",
-    "release": "8",
+    "version": "3.1.0",
+    "release": "13",
     "depends": "+linkease-runtime-transition +linkease +linkeasefull +luci-app-linkeasefull +luci-app-linkeasefull-embed +luci-lib-linkeasefile +luci-i18n-linkeasefull-zh-cn",
     "luci_entry": "/cgi-bin/luci/admin/services/linkeasefull",
     "meta_dir": "apps/linkeasefull/app-meta-linkeasefull"
@@ -701,7 +736,7 @@
     "website": "https://mise.jdx.dev/",
     "author": "LinkEase",
     "version": "0.1.1",
-    "release": "7",
+    "release": "8",
     "depends": "+mise-runtime +luci-app-mise",
     "luci_entry": "/cgi-bin/luci/admin/services/mise",
     "meta_dir": "apps/mise/app-meta-mise"
@@ -850,8 +885,8 @@
     ],
     "website": "https://github.com/openclaw/openclaw",
     "author": "xiaobao",
-    "version": "0.1.13",
-    "release": "3",
+    "version": "0.1.14",
+    "release": "1",
     "depends": "+luci-app-openclawmgr +luci-i18n-openclawmgr-zh-cn",
     "luci_entry": "/cgi-bin/luci/admin/services/openclawmgr",
     "meta_dir": "apps/openclawmgr/app-meta-openclawmgr"
