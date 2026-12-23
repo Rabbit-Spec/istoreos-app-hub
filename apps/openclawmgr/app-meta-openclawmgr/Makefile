@@ -2,8 +2,8 @@
 
 include $(TOPDIR)/rules.mk
 
-PKG_VERSION:=0.1.14
-PKG_RELEASE:=1
+PKG_VERSION:=0.1.13
+PKG_RELEASE:=3
 
 META_TITLE:=OpenClaw Launcher
 META_TITLE.en:=OpenClaw Launcher

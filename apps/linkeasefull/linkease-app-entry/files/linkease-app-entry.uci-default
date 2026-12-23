@@ -32,5 +32,5 @@ fi
 
 /etc/init.d/linkease-app-entry enable
 # This also runs from S10boot. S99linkease-app-entry owns boot startup;
-# live package installation restarts the entry in postinst instead.
+# live package installation starts the service through default_postinst.
 exit 0
