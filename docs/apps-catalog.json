@@ -1039,7 +1039,7 @@
     "website": "https://github.com/LyricsGod/luci-app-quarkopen",
     "author": "LyricsGod",
     "version": "1.4.6",
-    "release": "1",
+    "release": "2",
     "depends": "+quarkopen +luci-app-quarkopen",
     "luci_entry": "/cgi-bin/luci/admin/nas/quarkopen",
     "meta_dir": "apps/quarkopen/app-meta-quarkopen"
