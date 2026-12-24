@@ -75,7 +75,9 @@ apps:
         luci:
             - local: apps/casx/luci-app-casx
               remote: openwrt-app-actions/applications/luci-app-casx
-        meta: []
+        meta:
+            - local: apps/casx/app-meta-casx
+              remote: openwrt-app-meta/applications/app-meta-casx
     chinesesubfinder:
         services: []
         luci:
@@ -133,13 +135,17 @@ apps:
         luci:
             - local: apps/crossdesk/luci-app-crossdesk
               remote: openwrt-app-actions/applications/luci-app-crossdesk
-        meta: []
+        meta:
+            - local: apps/crossdesk/app-meta-crossdesk
+              remote: openwrt-app-meta/applications/app-meta-crossdesk
     iconhub:
         services: []
         luci:
             - local: apps/iconhub/luci-app-iconhub
               remote: openwrt-app-actions/applications/luci-app-iconhub
-        meta: []
+        meta:
+            - local: apps/iconhub/app-meta-iconhub
+              remote: openwrt-app-meta/applications/app-meta-iconhub
     kimi:
         services:
             - local: apps/kimi/kimi

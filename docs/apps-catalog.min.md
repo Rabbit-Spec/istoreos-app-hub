@@ -10,18 +10,20 @@ Format: `id — title — description`
 - ap-modem — 访问AP/光猫 — 让局域网客户端访问不同子网的AP或光猫（只支持 OpenWRT 21 以上）
 - arcadia — Arcadia 一站式代码自动化运维平台 — 写脚本、跑定时任务、服务托管、消息聚合、AI Agent 运行基座，一个面板搞定全流程
 - baidudrive — 百度网盘 — 百度网盘 iStoreOS 版
+- casx — Cloud Auto Save X — 网盘自动转存（CASX）：资源发现、追剧定时转存、智能重命名、数据同步、CAS/STRM 生成、302 播放、自动签到、通知推送与异常自动修复一体化。
 - chinesesubfinder — ChineseSubFinder中文字幕 — ChineseSubFinder是一个中文字幕平台。
 - claude-code — Claude Code — 在 iStoreOS 上安装并通过浏览器终端运行 Anthropic Claude Code 编码代理。
 - clouddrive2 — CloudDrive2 — CloudDrive 是一个强大的多云盘管理工具，为用户提供包含云盘本地挂载的一站式的多云盘解决方案。
 - cloudreve — Cloudreve 私有云盘 — 支持多家存储驱动的自建网盘系统，Web 界面管理文件、分享、WebDAV。
 - codeserver — CodeServer — 一个在线版本的VSCode，可以在线开发。
 - codex — Codex — 在 iStoreOS 上安装并通过浏览器终端运行 OpenAI Codex 编码代理。
+- crossdesk — CrossDesk — CrossDesk 自托管信令与 TURN 中继服务，为 CrossDesk 客户端提供设备注册、在线状态与远程会话信令，直连失败时经 TURN 中继媒体。
 - ddnsto — DDNSTO路由远程 — DDNSTO内网穿透，可以外网远程你的路由器
 - demon — 容器魔王 — 【魔王现世】为 iStoreOS 特制，收益更高。每月至高可赚「千元」，现在上线秒领「30天20%收益加成」，挂机托管自动赚米，拿到手软！替代网心云的「容器魔方」。
 - dockermanager — Docker管理 — 更简单专业的 Docker 管理器，加速更快更方便.
 - dpanel — DPanel 可视化面板 — 轻量化 docker 可视化管理面板。
 - drawio — DrawIO绘图 — DrawIO是运行在浏览器中的在线绘图工具。
-- dsh — DSH — DeepSeek Harness Web 工作台，支持标准 Native 与 Docker 运行方式，提供模型、会话、工具、审批和插件能力。
+- dsh — DSH — DeepSeek Harness Web 工作台，提供模型、会话、工具、审批和插件能力，并在受控 Docker 容器中运行。
 - emby — Emby影院 — Emby是一个多媒体串流平台，可以让您方便地管理和串流您的媒体。
 - excalidraw — Excalidraw画板 — Excalidraw是支持多人协同的私有化在线画板工具。
 - fastnet — FastNet 网络测速 — FastNet 提供网络测速与网络诊断 Web UI，默认端口 3200。
@@ -31,6 +33,7 @@ Format: `id — title — description`
 - hermes — Hermes — 运行在您的服务器上的自我改进型人工智能代理。它采用跨会话累积的分层内存、在您离线时运行的定时任务调度程序，以及自动保存可重用程序的技能系统。
 - homeassistant — Home Assistant — 开源智能家居系统，将本地控制和隐私放在首位。
 - htreader — HTReader在线读书 — HTReader 是一个网页版本在线读书。
+- iconhub — IconHub 图标补完计划 — 为 OpenWrt 与 iStoreOS 局域网设备提供 5,380+ 自定义图标、设备备注与 DHCP 静态绑定管理
 - immich — immich相册 — Immich 是一个自我托管的照片和视频管理解决方案。
 - istoredup — iStoreDup — iStoreOS 容器版。此插件已废弃，iStoreOS 请使用更方便的「ShadoWRT」，保留此插件仅为其他系统体验 iStoreOS 之用
 - istoreenhance — KSpeeder(原iStore增强) — KSpeeder 为 Docker 镜像、软件包/文件下载和 GitHub/GitLab 公开仓库克隆提供网络加速。
@@ -64,6 +67,7 @@ Format: `id — title — description`
 - photoprism — PhotoPrism相册管理 — PhotoPrism是一个AI驱动的相册管理应用。
 - picoclaw — PicoClaw 网关 — PicoClaw 的图形管理面板，默认 Gateway 模式，需要时临时打开 Launcher 面板改配置。
 - plex — Plex影院 — Plex是一个多媒体串流平台，可以让您方便地管理和串流您的媒体。
+- portalbitrate — PS Portal 码率增强 — 解锁 PlayStation Portal 局域网串流码率上限（65 / 100 / 200 Mbps）
 - pve — Proxmox虚拟机(PVE) — 运行在 iStoreOS 上面的 Proxmox(PVE) 虚拟机平台。
 - quarkopen — 夸克网盘直挂 — 把夸克网盘通过开放 API 直挂为本地 FUSE 文件系统，支持目录/文件缓存、顺序预读、Jellyfin 友好，带 LuCI 管理界面与开机自启。
 - rtbwmon — 实时流量 — 实时查看客户端网速，无后台服务

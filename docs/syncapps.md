@@ -117,12 +117,13 @@ crossdesk、iconhub、portalbitrate、routelink、sweetreader 八个应用。
 QuarkOpen 保留上游 1.4.6 的运行包、LuCI 包、元包及完整映射，不以 legacy 的旧配方覆盖。
 
 agent2api、cloudreve 已同步 `openwrt-app-meta` 中对应的元包，包含图标和配置脚本。
+截至 2026-12-24，casx、crossdesk、iconhub 的配套元包也已补入，保持来源包名、
+图标、配置脚本与发布号，新增对应 meta 映射。portalbitrate 已有完整 meta 映射；
+聚合仓库的 0.0.4 比 legacy 的 0.0.3 更新，保留聚合版本。QuarkOpen 同样保留
+聚合仓库的发布号 2 及包钩子、挂载归属修正，不用 legacy 较旧的配方覆盖。
+
 以下应用在来源元数据仓库尚无对应的 `app-meta-*`，因此映射保留 `meta: []`：
 
-- casx
-- crossdesk
-- iconhub
-- portalbitrate
 - routelink
 - sweetreader
 

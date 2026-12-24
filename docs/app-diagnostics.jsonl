@@ -4,18 +4,20 @@
 {"id":"ap-modem","type":"native","depends":["luci-app-ap-modem","luci-i18n-ap-modem-zh-cn","luci-js-deps"],"autoconf":false,"istorec":false,"init":false,"config":false,"luci":true}
 {"id":"arcadia","type":"docker","depends":["docker-deps","luci-app-arcadia","luci-i18n-arcadia-zh-cn"],"autoconf":false,"istorec":true,"init":false,"config":true,"luci":true}
 {"id":"baidudrive","type":"native","depends":["baidudrive","luci-app-baidudrive","luci-i18n-baidudrive-zh-cn"],"autoconf":true,"istorec":false,"init":false,"config":false,"luci":true}
+{"id":"casx","type":"docker","depends":["docker-deps","luci-app-casx","luci-i18n-casx-zh-cn"],"autoconf":true,"istorec":true,"init":false,"config":true,"luci":true}
 {"id":"chinesesubfinder","type":"docker","depends":["docker-deps","luci-app-chinesesubfinder","luci-i18n-chinesesubfinder-zh-cn"],"autoconf":true,"istorec":true,"init":false,"config":true,"luci":true}
 {"id":"claude-code","type":"native","depends":["claude-code","luci-app-claude-code","luci-app-mise"],"autoconf":true,"istorec":false,"init":false,"config":false,"luci":true}
 {"id":"clouddrive2","type":"docker","depends":["docker-deps","luci-app-clouddrive2","luci-i18n-clouddrive2-zh-cn"],"autoconf":false,"istorec":true,"init":true,"config":true,"luci":true}
 {"id":"cloudreve","type":"native","depends":["luci-app-cloudreve","luci-i18n-cloudreve-zh-cn"],"autoconf":true,"istorec":false,"init":true,"config":true,"luci":true}
 {"id":"codeserver","type":"docker","depends":["docker-deps","luci-app-codeserver","luci-i18n-codeserver-zh-cn"],"autoconf":true,"istorec":true,"init":false,"config":true,"luci":true}
 {"id":"codex","type":"native","depends":["codex","luci-app-codex","luci-app-mise"],"autoconf":true,"istorec":false,"init":false,"config":false,"luci":true}
+{"id":"crossdesk","type":"docker","depends":["docker-deps","luci-app-crossdesk","luci-i18n-crossdesk-zh-cn"],"autoconf":true,"istorec":true,"init":false,"config":true,"luci":true}
 {"id":"ddnsto","type":"native","depends":["ddnsto","luci-app-ddnsto","luci-i18n-ddnsto-zh-cn"],"autoconf":false,"istorec":false,"init":false,"config":false,"luci":true}
 {"id":"demon","type":"docker","depends":["docker-deps","luci-app-demon","luci-i18n-demon-zh-cn"],"autoconf":true,"istorec":true,"init":false,"config":true,"luci":true}
 {"id":"dockermanager","type":"native","depends":["dockermanager","luci-app-dockermanager"],"autoconf":true,"istorec":false,"init":false,"config":false,"luci":true}
 {"id":"dpanel","type":"docker","depends":["docker-deps","luci-app-dpanel","luci-i18n-dpanel-zh-cn"],"autoconf":true,"istorec":true,"init":false,"config":true,"luci":true}
 {"id":"drawio","type":"docker","depends":["docker-deps","luci-app-drawio","luci-i18n-drawio-zh-cn"],"autoconf":false,"istorec":true,"init":false,"config":true,"luci":true}
-{"id":"dsh","type":"native","depends":["dsh-native","luci-app-dsh","luci-i18n-dsh-zh-cn"],"autoconf":true,"istorec":false,"init":false,"config":false,"luci":true}
+{"id":"dsh","type":"docker","depends":["docker-deps","dsh","luci-app-dsh","luci-i18n-dsh-zh-cn"],"autoconf":true,"istorec":false,"init":false,"config":false,"luci":true}
 {"id":"emby","type":"docker","depends":["docker-deps","luci-app-emby","luci-i18n-emby-zh-cn"],"autoconf":true,"istorec":true,"init":false,"config":true,"luci":true}
 {"id":"excalidraw","type":"docker","depends":["docker-deps","luci-app-excalidraw","luci-i18n-excalidraw-zh-cn"],"autoconf":false,"istorec":true,"init":false,"config":true,"luci":true}
 {"id":"fastnet","type":"native","depends":["fastnet","luci-app-fastnet","luci-i18n-fastnet-zh-cn"],"autoconf":true,"istorec":false,"init":false,"config":false,"luci":true}
@@ -25,6 +27,7 @@
 {"id":"hermes","type":"docker","depends":["luci-app-hermes","luci-i18n-hermes-zh-cn"],"autoconf":false,"istorec":true,"init":false,"config":true,"luci":true}
 {"id":"homeassistant","type":"docker","depends":["docker-deps","luci-app-homeassistant","luci-i18n-homeassistant-zh-cn"],"autoconf":false,"istorec":true,"init":false,"config":true,"luci":true}
 {"id":"htreader","type":"docker","depends":["docker-deps","luci-app-htreader","luci-i18n-htreader-zh-cn"],"autoconf":false,"istorec":true,"init":false,"config":true,"luci":true}
+{"id":"iconhub","type":"native","depends":["luci-app-iconhub","luci-i18n-iconhub-zh-cn"],"autoconf":false,"istorec":false,"init":true,"config":true,"luci":true}
 {"id":"immich","type":"docker","depends":["docker-deps","luci-app-immich","luci-i18n-immich-zh-cn"],"autoconf":false,"istorec":true,"init":false,"config":true,"luci":true}
 {"id":"istoredup","type":"docker","depends":["docker-deps","luci-app-istoredup","luci-i18n-istoredup-zh-cn"],"autoconf":true,"istorec":true,"init":false,"config":true,"luci":true}
 {"id":"istoreenhance","type":"native","depends":["istoreenhance","luci-app-istoreenhance","luci-i18n-istoreenhance-zh-cn"],"autoconf":true,"istorec":false,"init":false,"config":false,"luci":true}
@@ -58,6 +61,7 @@
 {"id":"photoprism","type":"docker","depends":["docker-deps","luci-app-photoprism","luci-i18n-photoprism-zh-cn"],"autoconf":true,"istorec":true,"init":false,"config":true,"luci":true}
 {"id":"picoclaw","type":"native","depends":["luci-app-picoclaw-ng"],"autoconf":false,"istorec":false,"init":true,"config":true,"luci":true}
 {"id":"plex","type":"docker","depends":["docker-deps","luci-app-plex","luci-i18n-plex-zh-cn"],"autoconf":true,"istorec":true,"init":false,"config":true,"luci":true}
+{"id":"portalbitrate","type":"native","depends":["luci-app-portalbitrate","luci-i18n-portalbitrate-zh-cn","portalbitrate"],"autoconf":false,"istorec":false,"init":false,"config":false,"luci":true}
 {"id":"pve","type":"docker","depends":["docker-deps","luci-app-pve","luci-i18n-pve-zh-cn"],"autoconf":true,"istorec":true,"init":false,"config":true,"luci":true}
 {"id":"quarkopen","type":"native","depends":["luci-app-quarkopen","quarkopen"],"autoconf":false,"istorec":false,"init":false,"config":false,"luci":true}
 {"id":"rtbwmon","type":"native","depends":["luci-app-rtbwmon","luci-i18n-rtbwmon-zh-cn"],"autoconf":false,"istorec":false,"init":true,"config":false,"luci":true}

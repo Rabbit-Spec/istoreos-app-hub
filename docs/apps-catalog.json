@@ -104,6 +104,23 @@
     "meta_dir": "apps/baidudrive/app-meta-baidudrive"
   },
   {
+    "id": "casx",
+    "title": "Cloud Auto Save X",
+    "description": "网盘自动转存（CASX）：资源发现、追剧定时转存、智能重命名、数据同步、CAS/STRM 生成、302 播放、自动签到、通知推送与异常自动修复一体化。",
+    "description_en": "Cloud Auto Save X (CASX): cloud-drive resource discovery, scheduled drama saving, smart renaming, data sync, CAS/STRM generation, 302 streaming, sign-in, notifications and automatic repair in one web platform.",
+    "tags": [
+      "nas",
+      "net"
+    ],
+    "website": "https://github.com/OzoO0/cloud-auto-save-x",
+    "author": "OzoO0",
+    "version": "1.0.0",
+    "release": "20261202",
+    "depends": "+luci-app-casx +luci-i18n-casx-zh-cn +docker-deps",
+    "luci_entry": "/cgi-bin/luci/admin/services/casx",
+    "meta_dir": "apps/casx/app-meta-casx"
+  },
+  {
     "id": "chinesesubfinder",
     "title": "ChineseSubFinder中文字幕",
     "description": "ChineseSubFinder是一个中文字幕平台。",
@@ -206,6 +223,23 @@
     "meta_dir": "apps/codex/app-meta-codex"
   },
   {
+    "id": "crossdesk",
+    "title": "CrossDesk",
+    "description": "CrossDesk 自托管信令与 TURN 中继服务，为 CrossDesk 客户端提供设备注册、在线状态与远程会话信令，直连失败时经 TURN 中继媒体。",
+    "description_en": "Self-hosted CrossDesk signaling and TURN relay service for device registration, presence and session signaling, relaying media when direct connection fails.",
+    "tags": [
+      "net",
+      "service"
+    ],
+    "website": "https://github.com/kunkundi/crossdesk-server",
+    "author": "kunkundi",
+    "version": "0.0.1",
+    "release": "20261201",
+    "depends": "+luci-app-crossdesk +luci-i18n-crossdesk-zh-cn +docker-deps",
+    "luci_entry": "/cgi-bin/luci/admin/services/crossdesk",
+    "meta_dir": "apps/crossdesk/app-meta-crossdesk"
+  },
+  {
     "id": "ddnsto",
     "title": "DDNSTO路由远程",
     "description": "DDNSTO内网穿透，可以外网远程你的路由器",
@@ -290,18 +324,17 @@
   {
     "id": "dsh",
     "title": "DSH",
-    "description": "DeepSeek Harness Web 工作台，支持标准 Native 与 Docker 运行方式，提供模型、会话、工具、审批和插件能力。",
-    "description_en": "DeepSeek Harness Web workbench with Standard Native and Docker backends for models, sessions, tools, approvals and plugins.",
+    "description": "DeepSeek Harness Web 工作台，提供模型、会话、工具、审批和插件能力，并在受控 Docker 容器中运行。",
+    "description_en": "DeepSeek Harness Web workbench for models, sessions, tools, approvals and plugins, running in a controlled Docker container.",
     "tags": [
       "ai",
-      "docker",
-      "native"
+      "docker"
     ],
     "website": "https://github.com/deepseek-ai/deepseek-harness",
     "author": "DeepSeek AI / LinkEase",
     "version": "1.0.0",
-    "release": "8",
-    "depends": "+dsh-native +luci-app-dsh +luci-i18n-dsh-zh-cn",
+    "release": "5",
+    "depends": "+dsh +luci-app-dsh +luci-i18n-dsh-zh-cn +docker-deps",
     "luci_entry": "/cgi-bin/luci/admin/services/dsh",
     "meta_dir": "apps/dsh/app-meta-dsh"
   },
@@ -456,6 +489,23 @@
     "depends": "+luci-app-htreader +luci-i18n-htreader-zh-cn +docker-deps",
     "luci_entry": "/cgi-bin/luci/admin/services/htreader",
     "meta_dir": "apps/htreader/app-meta-htreader"
+  },
+  {
+    "id": "iconhub",
+    "title": "IconHub 图标补完计划",
+    "description": "为 OpenWrt 与 iStoreOS 局域网设备提供 5,380+ 自定义图标、设备备注与 DHCP 静态绑定管理",
+    "description_en": "Customize device icons, aliases, and static DHCP leases for OpenWrt and iStoreOS",
+    "tags": [
+      "net",
+      "tool"
+    ],
+    "website": "https://github.com/Rabbit-Spec/IconHub-iStoreOS",
+    "author": "Rabbit-Spec",
+    "version": "0.0.2",
+    "release": "1",
+    "depends": "+luci-app-iconhub +luci-i18n-iconhub-zh-cn",
+    "luci_entry": "/cgi-bin/luci/admin/services/iconhub",
+    "meta_dir": "apps/iconhub/app-meta-iconhub"
   },
   {
     "id": "immich",
@@ -619,7 +669,7 @@
     "website": "https://ai.koolcenter.com",
     "author": "koolcenter",
     "version": "1.0.27",
-    "release": "2",
+    "release": "1",
     "depends": "+luci-app-kaiplus +kaiplus +luci-i18n-kaiplus-zh-cn",
     "luci_entry": "/cgi-bin/luci/admin/services/kaiplus",
     "meta_dir": "apps/kaiplus/app-meta-kaiplus"
@@ -702,8 +752,8 @@
     ],
     "website": "https://www.linkease.com/",
     "author": "xiaobao",
-    "version": "3.1.0",
-    "release": "13",
+    "version": "3.0.32",
+    "release": "8",
     "depends": "+linkease-runtime-transition +linkease +linkeasefull +luci-app-linkeasefull +luci-app-linkeasefull-embed +luci-lib-linkeasefile +luci-i18n-linkeasefull-zh-cn",
     "luci_entry": "/cgi-bin/luci/admin/services/linkeasefull",
     "meta_dir": "apps/linkeasefull/app-meta-linkeasefull"
@@ -885,8 +935,8 @@
     ],
     "website": "https://github.com/openclaw/openclaw",
     "author": "xiaobao",
-    "version": "0.1.14",
-    "release": "1",
+    "version": "0.1.13",
+    "release": "3",
     "depends": "+luci-app-openclawmgr +luci-i18n-openclawmgr-zh-cn",
     "luci_entry": "/cgi-bin/luci/admin/services/openclawmgr",
     "meta_dir": "apps/openclawmgr/app-meta-openclawmgr"
@@ -1009,6 +1059,23 @@
     "depends": "+luci-app-plex +luci-i18n-plex-zh-cn +docker-deps",
     "luci_entry": "/cgi-bin/luci/admin/services/plex",
     "meta_dir": "apps/plex/app-meta-plex"
+  },
+  {
+    "id": "portalbitrate",
+    "title": "PS Portal 码率增强",
+    "description": "解锁 PlayStation Portal 局域网串流码率上限（65 / 100 / 200 Mbps）",
+    "description_en": "Unlock PlayStation Portal local streaming bitrate limit (65 / 100 / 200 Mbps)",
+    "tags": [
+      "net",
+      "tool"
+    ],
+    "website": "https://github.com/Rabbit-Spec/Portal-High-Bitrate-iStoreOS",
+    "author": "Rabbit-Spec",
+    "version": "0.0.4",
+    "release": "20261223",
+    "depends": "+portalbitrate +luci-app-portalbitrate +luci-i18n-portalbitrate-zh-cn",
+    "luci_entry": "/cgi-bin/luci/admin/services/portalbitrate",
+    "meta_dir": "apps/portalbitrate/app-meta-portalbitrate"
   },
   {
     "id": "pve",
