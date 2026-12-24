@@ -406,6 +406,8 @@ apps:
         services:
             - local: apps/kaiplus/kaiplus
               remote: openwrt-app-actions/applications/kaiplus
+            - local: apps/kaiplus/bubblewrap
+              remote: openwrt-app-actions/applications/bubblewrap
         luci:
             - local: apps/kaiplus/luci-app-kaiplus
               remote: openwrt-app-actions/applications/luci-app-kaiplus
